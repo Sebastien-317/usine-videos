@@ -1,0 +1,42 @@
+{
+  "titre": "Les codes de triche de GTA 6 : le mythe du comme avant",
+  "format": "mythe",
+  "theme": "presse",
+  "apprend": [
+    "Les codes de GTA 5 ne marchent pas dans GTA 6 : il y a 61 nouveaux codes, tous verrouillés tant que les 91 missions de l'histoire ne sont pas finies",
+    "Chaque code a son propre défi à réussir, par exemple lancer 100 grenades pour les armes explosives",
+    "Un seul code activé coupe la sauvegarde et les trophées de la session : il faut sauvegarder avant, et ouvrir le téléphone (haut sur la croix) puis maintenir L1 et R1 pour les taper"
+  ],
+  "legende": "GTA 6 : les codes de triche ne marchent pas comme dans GTA 5. Le verrou que personne ne voit venir. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "61 codes en 5 catégories ; disponibles seulement une fois l'histoire de Jason et Lucia terminée ; chaque code a sa condition ; saisie : téléphone avec haut, L1 et R1 maintenus, croix directionnelle ; un code désactive trophées et sauvegarde pendant la session (Journal du Geek, mis à jour le 25 nov. 2026)", "url": "https://www.journaldugeek.com/dossier/codes-de-triche-gta-6-la-liste-complete-et-comment-les-debloquer/"},
+    {"fait": "Aucun code utilisable avant d'avoir terminé les 91 missions de l'histoire ; les codes de GTA 5 ne fonctionnent pas dans GTA 6 ; pas de code d'invincibilité ni de soin ; un code désactive trophées et sauvegarde (Dexerto, mis à jour le 26 nov. 2026)", "url": "https://www.dexerto.fr/gta/codes-de-triche-gta-6-1664312/"},
+    {"fait": "Armes explosives : lancer 100 grenades ; munitions : 25 médailles aux stands de tir ; 61 entrées dont 21 véhicules et 16 filtres (ActuGaming, 18 nov. 2026)", "url": "https://www.actugaming.net/?p=833892"},
+    {"fait": "Activer un code désactive les nouveaux trophées et la sauvegarde pour la session ; les trophées déjà gagnés ne sont pas touchés ; 15 emplacements de sauvegarde manuelle ; aucun rejeu de mission (Games.gg, 18 nov. 2026, mis à jour le 28)", "url": "https://games.gg/grand-theft-auto-vi/guides/do-gta-6-cheats-turn-off-trophies-and-achievements/"}
+  ],
+  "scenes": [
+    {"voix": "Les codes de GTA 6 marchent comme avant. Vraiment ?",
+     "voix_jeu": "[curious] Les codes de GTA 6 marchent comme avant. Vraiment ?",
+     "visuels": ["officiel:#LT-027", "officiel:#LT-006", "officiel:#XL-140"], "gros": "TRICHE|DANS GTA 6"},
+    {"voix": "Faux. Ceux de GTA 5 ne marchent plus, et les 61 nouveaux sont verrouillés.",
+     "visuels": ["officiel:#XL-250", "officiel:#XL-227", "officiel:#XL-248"],
+     "compteur": {"valeur": 61, "suffixe": "", "label": "NOUVEAUX CODES"}, "tampon": "FAUX", "tamponMot": "Faux"},
+    {"voix": "Premier verrou : finir les 91 missions de l'histoire.",
+     "voix_jeu": "[short pause] Premier verrou : finir les 91 missions de l'histoire.",
+     "visuels": ["officiel:#T2-046", "officiel:#T2-053"],
+     "document": {"entete": "MENU PROGRESSION", "titre": "CODES DE TRICHE", "lignes": ["Histoire : [[à terminer]]", "Missions : 91", "Statut : Indisponible"], "tampon": "VERROUILLÉ"}},
+    {"voix": "Sauf que ça ne suffit pas. Pour les explosifs, il faut lancer 100 grenades.",
+     "voix_jeu": "[surprised] Sauf que ça ne suffit pas. Pour les explosifs, il faut lancer cent grenades.",
+     "visuels": ["officiel:#T2-039", "officiel:#LT-022", "officiel:#XL-287"],
+     "compteur": {"valeur": 100, "suffixe": "", "label": "GRENADES À LANCER"}},
+    {"voix": "Pour taper un code : téléphone, haut sur la croix, puis L1 et R1.",
+     "voix_jeu": "Pour taper un code : téléphone, flèche haut sur la croix, puis L1 et R1.",
+     "visuels": ["officiel:#XL-039", "officiel:#XL-071"],
+     "document": {"entete": "SAISIE", "titre": "COMMENT TAPER UN CODE", "lignes": ["Téléphone : haut", "Maintenir : [[L1 + R1]]", "Puis : croix directionnelle"], "tampon": "PS5 / XBOX"}},
+    {"voix": "Un seul code coupe sauvegarde et trophées. Sauvegarde avant.",
+     "voix_jeu": "[dramatically] Un seul code coupe sauvegarde et trophées. Sauvegarde avant.",
+     "visuels": ["officiel:#XL-332", "officiel:#T1-014"], "lieu": "LA SESSION · TROPHÉES COUPÉS"},
+    {"voix": "Pas de code d'invincibilité non plus. Tout le monde croit encore que…",
+     "visuels": ["officiel:#XL-276", "officiel:#XL-218"]}
+  ]
+}

@@ -1,0 +1,12 @@
+La vidéo « Les codes de triche de GTA 6 : le mythe du comme avant » est rendue (`sortie/2026-11-29-gta6-fr-1/video.mp4`) et en file d'attente pour le 29/11 à 19:00.
+
+- **Format et thème :** `mythe` en `presse`. La veille, c'était un `guide` en `neon`, donc l'un et l'autre changent.
+- **Contenu :** les codes de GTA 5 ne marchent plus et les 61 nouveaux sont verrouillés. Il faut d'abord finir les 91 missions de l'histoire, puis réussir un défi propre à chaque code (100 grenades lancées pour les explosifs). Un seul code coupe la sauvegarde et les trophées de la session.
+- **Sources lues aujourd'hui :** Journal du Geek, Dexerto, ActuGaming et Games.gg.
+- **Problèmes :**
+  - Le contrôle de voix entend mal « 100 grenades ». J'ai écrit « cent » dans `voix_jeu`, sans relancer l'aperçu, donc la prononciation reste à vérifier à l'écoute.
+  - Plusieurs plans officiels sont sombres à cause de l'étalonnage du thème, mais lisibles.
+  - La boucle fin → accroche reste un peu raide à voix haute (avertissement du validateur).
+  - La scène 7 n'a aucun habillage.
+- **Autre :** la recherche web renvoyait surtout des articles d'avant la sortie. Je n'ai donc pas trouvé d'actu postérieure au 26 novembre, et j'ai retenu les codes de triche, un sujet utile au joueur.
+vidéo envoyée pour publication manuelle : 20261129-1900-gta6-fr (32.0 Mo)
