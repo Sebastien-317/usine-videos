@@ -1,13 +1,13 @@
 {
- "projet": "Ce jour a changé le monde – épisode 8 : Edward Jenner (prises 1 et 2, voix TEst 1)",
+ "projet": "Ce jour a changé le monde – épisode 9 : Ignaz Semmelweis (prises 1 et 2, voix TEst 1)",
  "voix": [
   {
-   "nom": "jenner_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/lrfOu6FUI2DW4o2ErLf5/sL51NnzBBW1wH5LGo7yu/content.mp3?Expires=1795881600&KeyName=assets-cdn-key-1&Signature=qgw8nNkOuylPQ67GAbOTmfy1wGs="
+   "nom": "semmelweis_test1_prise1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/Q8Gc2E2WOJpxuCI5K65X/GAKm86EOeG51w68ABLkP/content.mp3?Expires=1795950000&KeyName=assets-cdn-key-1&Signature=h0BL3uEpQkkwXVBMOpcynPWED4g="
   },
   {
-   "nom": "jenner_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/De893E0WjU0k4CUxbCo9/zv5hktywv5aa5GbxVKhI/content.mp3?Expires=1795881600&KeyName=assets-cdn-key-1&Signature=vMGLEuPtBdAxkf6BinB2Eo8_DQY="
+   "nom": "semmelweis_test1_prise2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/ynbxRm11mCLsLC8d6iS9/fxvCraptYB55weNJHeTH/content.mp3?Expires=1795950000&KeyName=assets-cdn-key-1&Signature=7dfMX0jfX-ASh56y954xRqVLdeY="
   }
  ]
 }
