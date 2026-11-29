@@ -1,2 +1,2 @@
-jenner_test1_prise1 : récupéré par lien (644107 octets)
-jenner_test1_prise2 : récupéré par lien (639092 octets)
+semmelweis_test1_prise1 : récupéré par lien (649123 octets)
+semmelweis_test1_prise2 : récupéré par lien (659572 octets)
