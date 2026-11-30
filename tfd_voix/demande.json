@@ -1,11 +1,11 @@
 {
- "projet": "The First Door – Les annonces, c'est 21 %",
+ "projet": "The First Door – L'État paie ton patron",
  "voix": [
   {
-   "nom": "annonces_test1",
+   "nom": "aide_test1",
    "voice_id": "btrOWVw4HnFUW2uauFAv",
    "modele": "eleven_v4",
-   "texte": "[shouting] Tu passes tes soirées à répondre aux annonces ? Ce n'est pas là que la plupart des gens sont recrutés.\nLe ministère du Travail a demandé aux recruteurs d'où venait la personne finalement embauchée.\nLes annonces en ligne servent dans plus de la moitié des recrutements. Mais elles ne décrochent que 21 % des embauches.\n[shouting] Le reste passe par d'autres chemins : le réseau, les candidatures spontanées.\nEt même quand un recruteur publie en ligne, dans 79 % des cas il regarde aussi les candidatures spontanées.\nAlors en plus des annonces : choisis dix entreprises, trouve le nom du responsable, et écris-lui directement. Trois lignes, ton CV, tes dates."
+   "texte": "[shouting] L'État paie ton patron pour t'embaucher en alternance. Jusqu'à 5 000 euros.\nC'est l'aide à l'embauche d'un apprenti, versée sur la première année.\nLe montant dépend de la taille de l'entreprise et de ton diplôme.\nDans une PME : 5 000 euros jusqu'au bac, 4 500 pour un bac plus 2, 2 000 de bac plus 3 à bac plus 5.\n[shouting] Et pour le supérieur, cette aide ne vaut que pour les contrats signés avant le 31 décembre.\nAlors dans tes candidatures spontanées, ajoute une ligne : « M'embaucher en apprentissage vous ouvre droit à l'aide de l'État. »\n[shouting] Tu n'arrives pas les mains vides."
   }
  ]
 }
