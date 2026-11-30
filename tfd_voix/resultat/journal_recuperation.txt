@@ -1,2 +1,2 @@
-turing_test1_prise1 : récupéré par lien (700532 octets)
-turing_test1_prise2 : récupéré par lien (701786 octets)
+turing2_test1_prise1 : récupéré par lien (622373 octets)
+turing2_test1_prise2 : récupéré par lien (617358 octets)
