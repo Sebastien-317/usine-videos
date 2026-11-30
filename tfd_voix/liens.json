@@ -1,13 +1,13 @@
 {
- "projet": "Ce jour a changé le monde – épisode 10 : Alan Turing (prises 1 et 2, voix TEst 1)",
+ "projet": "Ce jour a changé le monde – épisode 10 v2 : Alan Turing, script simplifié (prises 1 et 2, voix TEst 1)",
  "voix": [
   {
-   "nom": "turing_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/KV2Eb8ydMo0Pdthj2UG2/5YYGomrLDmS3fIhJVZS5/content.mp3?Expires=1796047200&KeyName=assets-cdn-key-1&Signature=9YcRi8CSBZ1VeaYN39ZJPBd1C0Q="
+   "nom": "turing2_test1_prise1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/9SaNF17IDg8VxMbyE1eF/CPclKwwsHtQWTQrO3uYf/content.mp3?Expires=1796054400&KeyName=assets-cdn-key-1&Signature=SWFpn1aRTT6s4eUTox8hrMDQZAE="
   },
   {
-   "nom": "turing_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/qE4CCYGb8CaSWUVQUlPy/3JVDo3C2VoY5XoK4f2st/content.mp3?Expires=1796047200&KeyName=assets-cdn-key-1&Signature=pIcf9fIjyJC7ODFAQdTDAsgbpqU="
+   "nom": "turing2_test1_prise2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/aCl54ZDSSwBLPICbft6G/dxVjJoCnhRnRZ9wClGEw/content.mp3?Expires=1796054400&KeyName=assets-cdn-key-1&Signature=g-sxUL3M88V2-wkR4PWNsnJsgK4="
   }
  ]
 }
