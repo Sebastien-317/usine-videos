@@ -1,2 +1,2 @@
-semmelweis_test1_prise1 : récupéré par lien (649123 octets)
-semmelweis_test1_prise2 : récupéré par lien (659572 octets)
+turing_test1_prise1 : récupéré par lien (700532 octets)
+turing_test1_prise2 : récupéré par lien (701786 octets)
