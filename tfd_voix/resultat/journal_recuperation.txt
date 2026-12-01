@@ -1,2 +1,2 @@
-turing2_test1_prise1 : récupéré par lien (622373 octets)
-turing2_test1_prise2 : récupéré par lien (617358 octets)
+citicorp_test1_prise1 : récupéré par lien (641600 octets)
+citicorp_test1_prise2 : récupéré par lien (640346 octets)
