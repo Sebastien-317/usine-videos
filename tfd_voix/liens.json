@@ -1,13 +1,13 @@
 {
- "projet": "Ce jour a changé le monde – épisode 10 v2 : Alan Turing, script simplifié (prises 1 et 2, voix TEst 1)",
+ "projet": "Ce jour a changé le monde – épisode 11 : Citicorp Center (prises 1 et 2, voix TEst 1)",
  "voix": [
   {
-   "nom": "turing2_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/9SaNF17IDg8VxMbyE1eF/CPclKwwsHtQWTQrO3uYf/content.mp3?Expires=1796054400&KeyName=assets-cdn-key-1&Signature=SWFpn1aRTT6s4eUTox8hrMDQZAE="
+   "nom": "citicorp_test1_prise1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/wAQ9bKlIxlGIpp1KUFlE/mqAKHzNfdX90jpJkCKPq/content.mp3?Expires=1796158800&KeyName=assets-cdn-key-1&Signature=2mblrf98GiozWzebIFLzqCJ9Z6k="
   },
   {
-   "nom": "turing2_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/aCl54ZDSSwBLPICbft6G/dxVjJoCnhRnRZ9wClGEw/content.mp3?Expires=1796054400&KeyName=assets-cdn-key-1&Signature=g-sxUL3M88V2-wkR4PWNsnJsgK4="
+   "nom": "citicorp_test1_prise2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/O18uA0NC2YwkOc2CNKxI/ng2nA2etsj0tN0HyJrVj/content.mp3?Expires=1796158800&KeyName=assets-cdn-key-1&Signature=kqWOM1LQ4a7IIT3Q0DWaZ9ncKAQ="
   }
  ]
 }
