@@ -1,0 +1,136 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "GTA 6 : 7 bugs corrigés, as-tu le patch ?",
+  "legende": "GTA 6 : le patch qui corrige 7 bugs, dont ta sauvegarde. Ton jeu est-il à jour ? #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Version 1.002.002 le 23 novembre 2026 sur PS5 et Xbox Series ; sept corrections sous « General / Miscellaneous » : plantages, météo figée, autosauvegarde, appels qui ne se déclenchaient pas, niveau de recherche impossible à perdre, barre de la salle de sport, partenaires qui ne donnaient pas les sacs ; certains joueurs avaient perdu une grande part de progression faute d'autosauvegarde (ComicBook, 23 nov. 2026)",
+      "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-update-patch-notes-ps5-xbox-november-23/"
+    },
+    {
+      "fait": "PS5 : 603,8 Mo, Xbox : 1,6 Go ; installation PS5 : surligner le jeu, Options, recherche de mise à jour ; appel de mission jamais arrivé : installer le patch avant de recharger la sauvegarde ; sauvegarde manuelle avant les grosses missions, menu pause, onglet Game (Games.gg, 23 nov. 2026)",
+      "url": "https://games.gg/news/gta-6-update-1-002-002-patch-notes/"
+    },
+    {
+      "fait": "Version 01.002.002 du 23 novembre, 603,8 Mo sur PS5, 1,6 Go sur Xbox, mêmes sept correctifs (Beebom, mis à jour le 23 nov. 2026)",
+      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    },
+    {
+      "fait": "Patch 01.002.002, notes de mise à jour publiées (RockstarINTEL)",
+      "url": "https://rockstarintel.com/new-gta-vi-update-01-002-002-patch-notes-released/"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "7 bugs de trop dans ton GTA 6, si tu n'as pas mis à jour.",
+      "voix_jeu": "[surprised] 7 bugs de trop dans ton GTA 6, si tu n'as pas mis à jour.",
+      "visuels": [
+        "officiel:#XL-250",
+        "officiel:#XL-248"
+      ],
+      "gros": "7 BUGS|DANS TON GTA 6",
+      "seed": 11
+    },
+    {
+      "voix": "Le 23 novembre, Rockstar sort le patch 01.002.002. 603,8 Mo sur PS5.",
+      "voix_jeu": "[short pause] Le 23 novembre, Rockstar sort le patch 01.002.002. 603,8 mégaoctets sur PS5.",
+      "visuels": [
+        "officiel:#LT-027",
+        "officiel:#XL-276"
+      ],
+      "compteur": {
+        "valeur": 603.8,
+        "suffixe": " Mo",
+        "label": "LE PATCH SUR PS5"
+      },
+      "seed": 24
+    },
+    {
+      "voix": "Le pire : l'autosauvegarde ratait, des joueurs ont perdu de la progression.",
+      "voix_jeu": "[excited] Le pire : l'autosauvegarde ratait, des joueurs ont perdu de la progression.",
+      "visuels": [
+        "officiel:#XL-287",
+        "officiel:#XL-229"
+      ],
+      "lieu": "LEONIDA · AUTOSAUVEGARDE",
+      "seed": 37
+    },
+    {
+      "voix": "Deuxième piège : un appel qui n'arrive jamais bloque ta mission.",
+      "voix_jeu": "[curious] Deuxième piège : un appel qui n'arrive jamais bloque ta mission.",
+      "visuels": [
+        "officiel:#XL-279",
+        "officiel:#XL-331"
+      ],
+      "tampon": "BLOQUÉ",
+      "tamponMot": "bloque",
+      "seed": 50
+    },
+    {
+      "voix": "Réglés aussi : plantages, météo figée, étoile impossible à perdre.",
+      "voix_jeu": "[excited] Réglés aussi : plantages, météo figée, étoile impossible à perdre.",
+      "visuels": [
+        "officiel:#XL-250",
+        "officiel:#XL-224"
+      ],
+      "document": {
+        "entete": "PATCH 01.002.002",
+        "titre": "CE QUI EST CORRIGÉ",
+        "lignes": [
+          "Plantages : [[corrigés]]",
+          "Météo figée : [[corrigée]]",
+          "Étoile à perdre : [[corrigée]]"
+        ],
+        "tampon": "CORRIGÉ"
+      },
+      "seed": 63
+    },
+    {
+      "voix": "Sur PS5, surligne le jeu, Options, puis recherche de mise à jour.",
+      "voix_jeu": "[short pause] Sur PS5, surligne le jeu, Options, puis recherche de mise à jour.",
+      "visuels": [
+        "officiel:#XL-140",
+        "officiel:#XL-207"
+      ],
+      "seed": 76
+    },
+    {
+      "voix": "Sauvegarde aussi à la main avant les grosses missions. Sinon, ta partie cache…",
+      "voix_jeu": "[curious] Sauvegarde aussi à la main avant les grosses missions. Sinon, ta partie cache…",
+      "visuels": [
+        "officiel:#XL-189",
+        "officiel:#T2-053"
+      ],
+      "seed": 89
+    }
+  ],
+  "format": "chiffre",
+  "theme": "data",
+  "apprend": [
+    "Le patch 01.002.002 du 23 novembre corrige 7 problèmes, dont l'autosauvegarde qui ratait et des appels de mission qui n'arrivaient pas",
+    "Sur PS5, il se récupère en surlignant le jeu puis Options et la recherche de mise à jour, pour 603,8 Mo",
+    "Une sauvegarde manuelle avant les grosses missions se fait depuis le menu pause, onglet Game"
+  ]
+}
