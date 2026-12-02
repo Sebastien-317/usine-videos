@@ -1,1 +1,1 @@
-ia_test1 : OK (eleven_v4, 676 caractères)
+flan_test1 : OK (eleven_v4, 659 caractères)
