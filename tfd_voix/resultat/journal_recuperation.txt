@@ -1,2 +1,2 @@
-citicorp_test1_prise1 : récupéré par lien (641600 octets)
-citicorp_test1_prise2 : récupéré par lien (640346 octets)
+braille_test1_prise1 : récupéré par lien (588937 octets)
+braille_test1_prise2 : récupéré par lien (593116 octets)
