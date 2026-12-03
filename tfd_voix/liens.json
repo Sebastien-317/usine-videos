@@ -1,13 +1,21 @@
 {
- "projet": "Ce jour a changé le monde – épisode 12 : Louis Braille (prises 1 et 2, voix TEst 1)",
+ "projet": "Ce jour a changé le monde – épisodes 13 (Apollo 13) et 14 (Champollion), voix TEst 1",
  "voix": [
   {
-   "nom": "braille_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/go82agJRI2pnbQaMZHLf/pD8uc438joEv24rd8c1X/content.mp3?Expires=1796256000&KeyName=assets-cdn-key-1&Signature=oANKaMOZk_uhMdCkk8D3xauElTM="
+   "nom": "apollo13_test1_prise1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/NZ478JDYWbXf7RpL5bXV/cebRBj1nJlTXfVryNASH/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=M89aWXLGI3gUAf2SjmIlcgrqSdI="
   },
   {
-   "nom": "braille_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/xzhRDdL7yNSLq5G5sGqt/Jp6kyxOMueUZT2SOpC4f/content.mp3?Expires=1796256000&KeyName=assets-cdn-key-1&Signature=Fd0IqdzhrFqVhrKXt7CD0qHCnos="
+   "nom": "apollo13_test1_prise2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/XvPX5UAUVWd3h1Jkz7xk/j5iU5rm2UcEhiaJiNtJ6/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=dC1isaqKXVy3GYiEW5iVyTOuMz0="
+  },
+  {
+   "nom": "champollion_test1_prise1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/TrE6AlHJDXeudLnNiGjD/3THvexyyU8c8VGaeAioG/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=SQCqTJ9Hfae2IXlDLZcUvfrqcus="
+  },
+  {
+   "nom": "champollion_test1_prise2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/oDrjJ0CXNPlyLdNSSTgd/PEpYFFDA0LXGqlzm8ax0/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=P2s80H-vpLoatmOJGJ9FT7y72FA="
   }
  ]
 }
