@@ -1,1 +1,3 @@
-flan_test1 : OK (eleven_v4, 659 caractères)
+ghost_test1 : OK (eleven_v4, 682 caractères)
+pilates_test1 : OK (eleven_v4, 662 caractères)
+juniors_test1 : OK (eleven_v4, 627 caractères)
