@@ -1,2 +1,4 @@
-historique refusé (401) : b'{"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission speech_history_read to execute this operation.","status":"missing_permissions","request_id":"7be984af18fe919645b371c1a4689570"}}'
-flan_test1 : introuvable dans l'historique
+apollo13_test1_prise1 : récupéré par lien (651631 octets)
+apollo13_test1_prise2 : récupéré par lien (662080 octets)
+champollion_test1_prise1 : récupéré par lien (686321 octets)
+champollion_test1_prise2 : récupéré par lien (692591 octets)
