@@ -1,0 +1,13 @@
+La vidéo du jour est rendue et dans la file d'attente pour le 03/12 à 19:00 (`20261203-1900-gta6-fr`).
+
+- **Histoire :** « Ton téléphone dans GTA 6 : 3 réflexes ». Le joueur apprend trois choses :
+  - **Rappels :** l'onglet en haut du téléphone regroupe messages, appels manqués, actus et posts Snapmatic.
+  - **BuckMe :** il montre le distributeur le plus proche. Il faut y aller pour déposer, et chaque héros ne porte que jusqu'à 20 000 $.
+  - **WAiNK :** la manette vibre plus fort près de ce qui se scanne. Un monument scanné compte pour 1 sculpture sur 23.
+- **Format et thème :** `guide`, thème `terminal`. La veille était un `chiffre` en `data`.
+- **Sources lues aujourd'hui :** Journal du Geek (20 nov.), ActuGaming (19 nov.), Kami Labs (25 nov.) et Games.gg (27 nov., mis à jour le 1er déc.). Un guide disait que Snapmatic met la carte à jour, un autre le contredisait, donc je l'ai écarté.
+- **Problèmes :**
+  - Les plans officiels étaient disponibles. J'ai remplacé quatre plans trop sombres ou hors sujet (machine à café, échecs) avant le rendu.
+  - Le contrôle voix lit « Buck Meet » et « Wink » pour BuckMe et WAiNK. Je n'ai pas corrigé la prononciation.
+  - Le validateur a laissé deux avertissements : la boucle fin → accroche à relire à voix haute, et la scène 8 sans habillage.
+vidéo envoyée pour publication manuelle : 20261203-1900-gta6-fr (32.5 Mo)

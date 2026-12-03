@@ -1,0 +1,36 @@
+{
+  "titre": "Ton téléphone dans GTA 6 : 3 réflexes",
+  "format": "guide",
+  "theme": "terminal",
+  "apprend": [
+    "L'onglet Rappels, en haut du téléphone, regroupe messages non lus, appels manqués, actus et posts Snapmatic récents",
+    "BuckMe montre le distributeur le plus proche, mais il faut s'y rendre pour déposer, et chaque héros ne porte que jusqu'à 20 000 $",
+    "Sur WAiNK, la manette vibre plus fort près de ce qui se scanne, et un monument scanné compte pour 1 sculpture sur 23"
+  ],
+  "legende": "GTA 6 : les 3 réflexes de ton téléphone que presque personne n'a. Le dernier fait vibrer ta manette. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Snapmatic : posts pouvant cacher des points d'intérêt (zones de pêche, course illégale), à consulter chaque jour (Journal du Geek, 20 nov. 2026)", "url": "https://www.journaldugeek.com/dossier/gta-6-10-astuces-et-conseils-pour-bien-debuter-a-vice-city-sans-rien-depenser/"},
+    {"fait": "Jason et Lucia portent chacun jusqu'à 20 000 $ ; WAiNK : vibrations plus fortes à l'approche d'un élément scannable ; monuments scannables (ActuGaming, 19 nov. 2026)", "url": "https://www.actugaming.net/?p=834089"},
+    {"fait": "Onglet Rappels : messages, appels, actus, publications ; BuckMe puis ATM Finder place un repère sur le distributeur le plus proche ; manette qui vibre fort à pied = objet à scanner (Kami Labs, 25 nov. 2026)", "url": "https://kami-labs.fr/grand-theft-auto-6/debuter-dans-gta-6-15-conseils/"},
+    {"fait": "Rappels en haut du téléphone : messages non lus, appels manqués, news, posts Snapmatic ; BuckMe : ATM le plus proche, dépôt en se rendant au distributeur ; scanner le Monument of Leonidan Supremacy = 1 sur 23 sculptures WAiNK (Games.gg, 27 nov. 2026, mis à jour le 1er déc.)", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-phone-apps-every-app-and-what-they/"}
+  ],
+  "scenes": [
+    {"voix": "Ton téléphone dans GTA 6 fait plus que téléphoner.", "voix_jeu": "[curious] Ton téléphone dans GTA 6 fait plus que téléphoner.",
+     "visuels": ["officiel:#XL-292", "officiel:#LT-023"], "gros": "TON PORTABLE|DANS GTA 6"},
+    {"voix": "Réflexe un : ouvre Rappels, tout en haut.", "voix_jeu": "[excited] Réflexe un : ouvre Rappels, tout en haut.",
+     "visuels": ["pixabay:#169445", "officiel:#XL-311"], "liste": {"numero": 1, "texte": "OUVRE|RAPPELS"}},
+    {"voix": "Messages, appels manqués, actus, posts Snapmatic : tout est là.", "voix_jeu": "[short pause] Messages, appels manqués, actus, posts Snapmatic : tout est là.",
+     "visuels": ["pixabay:#233390", "officiel:#XL-287"],
+     "document": {"entete": "RAPPELS", "titre": "TOUT EN UN COUP", "lignes": ["Messages : [[non lus]]", "Appels : [[manqués]]", "Snapmatic : [[posts récents]]"], "tampon": "À OUVRIR"}},
+    {"voix": "Réflexe deux : BuckMe te montre le distributeur le plus proche.", "voix_jeu": "[curious] Réflexe deux : BuckMe te montre le distributeur le plus proche.",
+     "visuels": ["officiel:#XL-189", "officiel:#XL-143"], "liste": {"numero": 2, "texte": "BUCKME|ET L'ATM"}},
+    {"voix": "Car chacun de tes héros ne porte que jusqu'à 20000 $ sur lui.", "voix_jeu": "[surprised] Car chacun de tes héros ne porte que jusqu'à 20000 $ sur lui.",
+     "visuels": ["officiel:#XL-400", "officiel:#XL-191"], "compteur": {"valeur": 20000, "suffixe": " $", "label": "CASH MAX PAR HÉROS"}},
+    {"voix": "Réflexe trois : WAiNK. Ta manette vibre plus fort près de ce qui se scanne.", "voix_jeu": "[excited] Réflexe trois : WAiNK. Ta manette vibre plus fort près de ce qui se scanne.",
+     "visuels": ["officiel:#XL-140", "pixabay:#1110"], "liste": {"numero": 3, "texte": "SCANNE|AVEC WAINK"}},
+    {"voix": "Un monument scanné, c'est 1 sculpture sur 23 dans ta collection.", "voix_jeu": "[short pause] Un monument scanné, c'est 1 sculpture sur 23 dans ta collection.",
+     "visuels": ["officiel:beach palm trees", "officiel:helicopter"], "compteur": {"valeur": 23, "suffixe": "", "label": "SCULPTURES WAINK"}},
+    {"voix": "Tout ça tient dans un seul objet, qui est…", "voix_jeu": "[dramatically] Tout ça tient dans un seul objet, qui est…",
+     "visuels": ["officiel:#XL-292", "pixabay:#169445"]}
+  ]
+}
