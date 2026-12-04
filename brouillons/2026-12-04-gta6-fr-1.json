@@ -1,0 +1,36 @@
+{
+  "titre": "3 secrets de GTA 6 que tu ne trouveras pas par hasard",
+  "format": "top3",
+  "theme": "data",
+  "apprend": [
+    "L'ascenseur du Haymarket ne s'anime qu'entre 22 h et 2 h : il faut prendre celui à côté de l'ascenseur « hors service »",
+    "À la papeterie en ruines, un bloc flottant libère deux casquettes, un J pour Jason et un L pour Lucia",
+    "Au Sunlite Motel, en jouant Jason seul vers midi, une chambre verrouillée s'ouvre sur un pistolet-mitrailleur, le Little Friend W-10"
+  ],
+  "legende": "GTA 6 : 3 secrets cachés que tu ne trouveras pas par hasard. Le premier se mérite à midi. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Haymarket Building, West Ocean Beach, entre 22 h et 2 h en jeu ; ascenseur de gauche « Out of Order » = rencontre active ; prendre l'ascenseur voisin ; récompense : Carnival Ticket, coupon pour un caleçon gratuit (VICE, 24 nov. 2026)", "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/"},
+    {"fait": "Papeterie abandonnée au nord de la carte ; bâche bleue avec un objet à utiliser ; bloc flottant à toucher par en dessous ; deux casquettes tombent (VGC, 24 nov. 2026)", "url": "https://www.videogameschronicle.com/guide/gta-6-where-to-find-the-mario-luigi-hats/"},
+    {"fait": "Sunlite Motel, Ocean Beach ; jouer Jason seul entre midi et 14 h ; attendre qu'une voiture rouge laisse un corps sur la route ; chambre ouverte ; Little Friend W-10 par terre (GTA Boom, 27 nov. 2026)", "url": "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00"},
+    {"fait": "Haymarket Building, West Ocean Beach, de 22 h à 2 h ; casquettes J et L à la papeterie Lawton Co. (The Loadout, 26 nov. 2026)", "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"}
+  ],
+  "scenes": [
+    {"voix": "3 secrets de GTA 6 que tu ne trouveras pas par hasard.", "voix_jeu": "[excited] 3 secrets de GTA 6 que tu ne trouveras pas par hasard.",
+     "visuels": ["officiel:woman holding gun", "officiel:man on his phone"], "gros": "3 SECRETS|DE GTA 6"},
+    {"voix": "Numéro 3 : l'immeuble Haymarket, de 22 h à 2 h.", "voix_jeu": "[short pause] Numéro 3 : l'immeuble Hèmarkette, de 22 h à 2 h.",
+     "visuels": ["officiel:nightclub party", "officiel:city night street"], "liste": {"numero": 3, "texte": "L'ASCENSEUR|EN PANNE"}, "lieu": "WEST OCEAN BEACH · NUIT"},
+    {"voix": "Prends l'ascenseur voisin de celui en panne. Récompense : un caleçon gratuit.", "voix_jeu": "[surprised] Prends l'ascenseur voisin de celui en panne. Récompense : un caleçon gratuit.",
+     "visuels": ["officiel:#XL-224", "officiel:#XL-263"], "lieu": "HAYMARKET · LA NUIT"},
+    {"voix": "Le numéro 2 ne se voit qu'en levant les yeux.", "voix_jeu": "[curious] Le numéro 2 ne se voit qu'en levant les yeux.",
+     "visuels": ["officiel:beach palm trees", "officiel:helicopter"], "liste": {"numero": 2, "texte": "LA PAPETERIE|EN RUINES"}},
+    {"voix": "Un bloc flotte dans les ruines. Frappe-le : deux casquettes, J et L.", "voix_jeu": "[excited] Un bloc flotte dans les ruines. Frappe-le : deux casquettes, J et L.",
+     "visuels": ["officiel:alligator swamp", "officiel:woman holding gun"], "tampon": "J + L", "tamponMot": "casquettes"},
+    {"voix": "Numéro 1 : le Sunlite Motel. Midi, avec Jason seul.", "voix_jeu": "[short pause] Numéro 1 : le Sonlaïte Motel. Midi, avec Jason seul.",
+     "visuels": ["officiel:#XL-196", "officiel:#XL-140"], "liste": {"numero": 1, "texte": "LE MOTEL|À MIDI"}},
+    {"voix": "Attends qu'une voiture rouge laisse un corps. La chambre s'ouvre : un pistolet-mitrailleur.", "voix_jeu": "[dramatically] Attends qu'une voiture rouge laisse un corps. La chambre s'ouvre : un pistolet-mitrailleur.",
+     "visuels": ["officiel:#XL-248", "officiel:#XL-189"],
+     "document": {"entete": "MOTEL", "titre": "CHAMBRE VERROUILLÉE", "lignes": ["Heure : [[midi]]", "Perso : [[Jason seul]]", "Butin : [[Little Friend]]"], "tampon": "À TENTER"}},
+    {"voix": "Mais le secret que tout le monde rate, ce sont…", "voix_jeu": "[short pause] Mais le secret que tout le monde rate, ce sont…",
+     "visuels": ["officiel:#XL-276", "officiel:#XL-027"]}
+  ]
+}
