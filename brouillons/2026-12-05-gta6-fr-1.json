@@ -1,0 +1,35 @@
+{
+  "titre": "Butin GTA 6 : vends avant de tout perdre",
+  "format": "guide",
+  "theme": "neon",
+  "apprend": [
+    "Chaque héros ne porte que 20 000 dollars de liquide au maximum, et tout peut être perdu si tu es arrêté ou si tu meurs.",
+    "Mourir avec des sacs de butin les fait disparaître : il faut vendre vite.",
+    "Les receleurs ne paient pas pareil : Brian, Donnie et Dunk paient le moins, Tyrone est le meilleur pour la drogue, Yasmani pour les bijoux, et leurs taux s'affichent en survolant l'icône verte."
+  ],
+  "legende": "GTA 6 : ton butin peut disparaître d'un coup, voilà quoi faire avant de le perdre. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Jason et Lucia portent chacun jusqu'à 20 000 $ en liquide ; argent perdu en partie ou en totalité si arrêté ou mort ; dépôt au distributeur sur le compte BuckMe ; les receleurs paient des prix différents, icônes vertes sur la carte (ActuGaming, 19 nov. 2026)", "url": "https://www.actugaming.net/?p=834089"},
+    {"fait": "BuckMe puis ATM Finder place un repère sur le distributeur le plus proche ; mourir avec des sacs de butin les fait disparaître (GameSpot, via Kami Labs, 25 nov. 2026)", "url": "https://kami-labs.fr/grand-theft-auto-6/debuter-dans-gta-6-15-conseils/"},
+    {"fait": "Sept receleurs ; Brian, Donnie et Dunk paient le moins ; Tyrone meilleur pour la drogue, Yasmani pour les bijoux et billets marqués ; survol de l'icône verte pour voir les taux ; l'argent des coffres arrive en billets marqués qu'un receleur doit blanchir (GTABase, 19 nov. 2026)", "url": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy"},
+    {"fait": "Drogue, bijoux et billets marqués créent des choix de vente différents ; l'argent en banque subit de plus petites pertes à la mort ou à l'arrestation ; le téléphone localise les distributeurs (Games.gg, publié le 12 nov., mis à jour le 28 nov. 2026)", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-beginner-tips-what-to-do-first/"}
+  ],
+  "scenes": [
+    {"voix": "Ton butin dans GTA 6 peut disparaître d'un coup.", "voix_jeu": "[curious] Ton butin dans GTA 6 peut disparaître d'un coup.",
+     "visuels": ["officiel:#XL-130", "officiel:#XL-022"], "gros": "TON BUTIN|DANS GTA 6"},
+    {"voix": "Chaque héros porte 20 000 dollars maximum. Arrêté ou mort, tu peux tout perdre.", "voix_jeu": "Chaque héros porte 20 000 dollars maximum. [short pause] Arrêté ou mort, tu peux tout perdre.",
+     "visuels": ["officiel:#XL-250", "pixabay:money counting"], "compteur": {"valeur": 20, "prefixe": "", "suffixe": " 000 $", "label": "LIQUIDE MAX PAR HÉROS"}},
+    {"voix": "Un : ouvre BuckMe, puis ATM Finder. Dépose ton liquide au distributeur.", "voix_jeu": "[excited] Un : ouvre BuckMe, puis ATM Finder. Dépose ton liquide au distributeur.",
+     "visuels": ["officiel:#XL-189", "officiel:#XL-187"], "liste": {"numero": 1, "texte": "DÉPOSE|TON LIQUIDE"}},
+    {"voix": "Deux : vends vite. Si tu meurs avec tes sacs de butin, ils disparaissent.", "voix_jeu": "Deux : vends vite. [short pause] Si tu meurs avec tes sacs de butin, ils disparaissent.",
+     "visuels": ["officiel:#XL-287", "officiel:#LT-027"], "liste": {"numero": 2, "texte": "VENDS|VITE"}},
+    {"voix": "Trois : les receleurs ne paient pas pareil. Survole leur icône verte.", "voix_jeu": "[curious] Trois : les receleurs ne paient pas pareil. Survole leur icône verte.",
+     "visuels": ["officiel:#XL-140", "pixabay:jewelry shop"], "liste": {"numero": 3, "texte": "COMPARE|LES TAUX"}},
+    {"voix": "Tyrone paie mieux la drogue, Yasmani les bijoux.", "voix_jeu": "[excited] Tyrone paie mieux la drogue, Yasmani les bijoux.",
+     "visuels": ["officiel:#XL-334", "officiel:#XL-159"], "document": {"entete": "RECEL", "titre": "QUI PAIE QUOI", "lignes": ["Drogue : [[Tyrone]]", "Bijoux : [[Yasmani]]", "Moins chers : Brian, Donnie, Dunk"], "tampon": "À SAVOIR"}},
+    {"voix": "L'argent des coffres est marqué : seul un receleur le blanchit.", "voix_jeu": "[surprised] L'argent des coffres est marqué : seul un receleur le blanchit.",
+     "visuels": ["officiel:#XL-412", "officiel:#XL-354"], "tampon": "MARQUÉ", "tamponMot": "marqué"},
+    {"voix": "Le pire, c'est que…", "voix_jeu": "[short pause] Le pire, c'est que…",
+     "visuels": ["officiel:#XL-130"]}
+  ]
+}
