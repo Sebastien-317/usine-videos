@@ -1,0 +1,157 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "GTA 6 : le patch de 117 corrections",
+  "legende": "GTA 6 : le patch du 30 novembre corrige 117 problèmes, de la météo figée au sac de Lucia perdu. Installe-le avant de relancer ta partie. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Journal du Geek, 30 nov. 2026 : Title Update 930 087 001, PS5 01.003.000 d'environ 1,178 Go, Xbox 2,34 Go ; aucun nouveau contenu, plus de 100 corrections ; sauvegarde, météo, GPS, écran noir ; correctif du Quick Resume Xbox pouvant mettre fin à l'astuce des 30 images ; installer avant de relancer la partie ; redémarrer si Camion-restaurant en double",
+      "url": "https://www.journaldugeek.com/2026/11/30/gta-6-recoit-deja-un-nouveau-patch-et-celui-la-est-enorme-avec-plus-dune-centaine-de-changements/"
+    },
+    {
+      "fait": "Dexerto.fr, 30 nov. 2026 : textures de routes floues, ombres, reflets, apparitions brusques du décor ; blocages de progression, impossibilité de changer de personnage chapitre 3, sac de vêtements de Lucia, heure figée",
+      "url": "https://www.dexerto.fr/gta/gta-6-deploie-mise-a-jour-majeure-qui-corrige-graphismes-et-bugs-1665293/"
+    },
+    {
+      "fait": "Gamewave, 30 nov. 2026 : 117 points de correction dont 17 en graphismes et visuels, 1,1 Go PS5, 2,3 Go Xbox, aucun nouveau contenu, chapitre 2 le temps s'écoule à nouveau",
+      "url": "https://gamewave.fr/gta-6/gta-6-patch-notes-title-update-930-087-001-du-30-novembre-detail-de-la-mise-a-jour/"
+    },
+    {
+      "fait": "GamingProMax : patch 1 le 23 novembre (1.002.002), patch 2 le 30 novembre (1.003.000), deux lundis à sept jours d'écart ; prochain patch possible le 7 décembre, non confirmé par Rockstar",
+      "url": "https://gamingpromax.com/gta-6-next-update-december-7-2026/"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "30 novembre : ton GTA 6 a reçu 117 corrections.",
+      "voix_jeu": "[dramatically] 30 novembre : ton GTA 6 a reçu 117 corrections.",
+      "visuels": [
+        "officiel:#LT-027",
+        "officiel:#XL-218"
+      ],
+      "gros": "GTA 6|117 BUGS",
+      "seed": 11
+    },
+    {
+      "voix": "Onze jours après la sortie, Rockstar publie son plus gros patch.",
+      "visuels": [
+        "officiel:#XL-250",
+        "officiel:#XL-227"
+      ],
+      "lieu": "ROCKSTAR · APRÈS LA SORTIE",
+      "seed": 24
+    },
+    {
+      "voix": "Le 19 : la sortie. Le 23 : un patch. Le 30 : celui-ci.",
+      "voix_jeu": "[short pause] Le 19 : la sortie. Le 23 : un patch. Le 30 : celui-ci.",
+      "visuels": [
+        "officiel:#XL-140",
+        "officiel:#XL-039"
+      ],
+      "frise": {
+        "etapes": [
+          {
+            "date": "19 NOV.",
+            "texte": "Sortie"
+          },
+          {
+            "date": "23 NOV.",
+            "texte": "Patch 1"
+          },
+          {
+            "date": "30 NOV.",
+            "texte": "Patch 2"
+          }
+        ]
+      },
+      "seed": 37
+    },
+    {
+      "voix": "L'heure restait figée au chapitre 2. Corrigé. Jason perdait le sac de Lucia.",
+      "voix_jeu": "[surprised] L'heure restait figée au chapitre 2. Corrigé. Jason perdait le sac de Lucia.",
+      "visuels": [
+        "officiel:#XL-276",
+        "officiel:#XL-287"
+      ],
+      "document": {
+        "entete": "NOTES DE PATCH",
+        "titre": "CE QUI TE BLOQUAIT",
+        "lignes": [
+          "Chapitre 2 : heure [[figée]]",
+          "Sac de Lucia : perdu par Jason",
+          "Camion-restaurant en double"
+        ],
+        "tampon": "CORRIGÉ"
+      },
+      "tamponMot": "Corrigé",
+      "seed": 50
+    },
+    {
+      "voix": "Images : 17 corrections. Routes floues, ombres défectueuses.",
+      "visuels": [
+        "officiel:#XL-277",
+        "officiel:#XL-263"
+      ],
+      "compteur": {
+        "valeur": 17,
+        "prefixe": "",
+        "suffixe": "",
+        "label": "CORRECTIONS D'IMAGE"
+      },
+      "seed": 63
+    },
+    {
+      "voix": "Sur Xbox, l'astuce des 30 images par seconde pourrait mourir.",
+      "voix_jeu": "[curious] Sur Xbox, l'astuce des 30 images par seconde pourrait mourir.",
+      "visuels": [
+        "officiel:#XL-331",
+        "officiel:#XL-367"
+      ],
+      "seed": 76
+    },
+    {
+      "voix": "Installe-le avant de jouer. Lundi prochain, un autre ? Rien d'officiel.",
+      "visuels": [
+        "officiel:#T2-046",
+        "officiel:#XL-224"
+      ],
+      "seed": 89
+    },
+    {
+      "voix": "Le plus lourd à ce jour est tombé le…",
+      "voix_jeu": "[dramatically] Le plus lourd à ce jour est tombé le…",
+      "visuels": [
+        "officiel:police chase night"
+      ],
+      "seed": 102
+    }
+  ],
+  "format": "saga",
+  "theme": "presse",
+  "apprend": [
+    "Le patch du 30 novembre corrige 117 points, sans aucun contenu nouveau, et pèse environ 1,2 Go sur PS5 contre 2,3 Go sur Xbox Series",
+    "Il débloque des problèmes de progression : heure figée au chapitre 2, sac de vêtements de Lucia perdu par Jason, mission Camion-restaurant en double (un redémarrage suffit)",
+    "Sur Xbox, la correction du Quick Resume pourrait tuer l'astuce pour dépasser 30 images par seconde ; le patch du 7 décembre n'est qu'une projection, pas une annonce"
+  ]
+}
