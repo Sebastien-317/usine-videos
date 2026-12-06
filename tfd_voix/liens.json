@@ -1,21 +1,25 @@
 {
- "projet": "Ce jour a changé le monde – épisodes 13 (Apollo 13) et 14 (Champollion), voix TEst 1",
+ "projet": "Ce jour a changé le monde – épisodes 15 à 19, voix TEst 1",
  "voix": [
   {
-   "nom": "apollo13_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/NZ478JDYWbXf7RpL5bXV/cebRBj1nJlTXfVryNASH/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=M89aWXLGI3gUAf2SjmIlcgrqSdI="
+   "nom": "ep15_rontgen_test1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/GaOUEuEq4Uezr1Tydpad/CrV2w3zL800uU6mdzLKX/content.mp3?Expires=1796569200&KeyName=assets-cdn-key-1&Signature=dlyNsyekfGzCICFwAT4WBBucMkM="
   },
   {
-   "nom": "apollo13_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/XvPX5UAUVWd3h1Jkz7xk/j5iU5rm2UcEhiaJiNtJ6/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=dC1isaqKXVy3GYiEW5iVyTOuMz0="
+   "nom": "ep16_snow_test1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/nGIqXGvSAN9kBtGTgIIh/pO7Kp2ToxdE83jgQtMxN/content.mp3?Expires=1796569200&KeyName=assets-cdn-key-1&Signature=yRcO3Xa5wsivGPA6kMQKE9U0Kc8="
   },
   {
-   "nom": "champollion_test1_prise1",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/TrE6AlHJDXeudLnNiGjD/3THvexyyU8c8VGaeAioG/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=SQCqTJ9Hfae2IXlDLZcUvfrqcus="
+   "nom": "ep17_montgolfier_test1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/Zg8G9lklJMpALWq2JmjM/hhuhk3CjfCGaSDhbTPpm/content.mp3?Expires=1796569200&KeyName=assets-cdn-key-1&Signature=s6LRdyjhdElrWIFwrPHbHA28cC4="
   },
   {
-   "nom": "champollion_test1_prise2",
-   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/oDrjJ0CXNPlyLdNSSTgd/PEpYFFDA0LXGqlzm8ax0/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=P2s80H-vpLoatmOJGJ9FT7y72FA="
+   "nom": "ep18_eratosthene_test1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/0oQC5jDibUe5sFDD7sx5/lzgCzVIqIPa8klXYk3Ve/content.mp3?Expires=1796569200&KeyName=assets-cdn-key-1&Signature=jiLJ7_J29cY_rgYlKxl0rYtH3Ac="
+  },
+  {
+   "nom": "ep19_spencer_test1",
+   "url": "https://elevenlabsusercontent.com/database/workspace/6b27ca36eff749be9649f19279fcb56b/content_generation/OfrDc6sY05nHP91zZGff/AvwmUWeWZKWGnJEumspS/content.mp3?Expires=1796569200&KeyName=assets-cdn-key-1&Signature=Z0QLrBu3O2Xiv41FdaHZBROBh1s="
   }
  ]
 }
