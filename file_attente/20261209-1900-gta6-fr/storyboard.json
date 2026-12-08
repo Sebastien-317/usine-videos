@@ -1,0 +1,151 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "GTA 6 : ta santé bloquée par la faim",
+  "legende": "GTA 6 : ta santé ne remonte plus ? Regarde ta ligne Nutrition. La corbeille de fruits de Lucia est gratuite. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Menu pause, onglet Jason et Lucia (L1 depuis la carte), lignes Sleep et Nutrition ; la faim ralentit la santé ; manger en maintenant R1 jusqu'à « Hunger Satiated » ; sandwich 5 $ ; corbeille de fruits gratuite chez Lucia (Bayside Apartments 201) ; lit de planque gratuit, Lucia à Bayside 201, Jason aux Keys ; dormir restaure santé et concentration (AllThings.how, 28 nov. 2026)",
+      "url": "https://allthings.how/?p=372941"
+    },
+    {
+      "fait": "Sauter des repas trop longtemps bloque la régénération de santé ; dormir restaure la santé et aide à régénérer santé et endurance après l'entraînement ; ne pas rentrer dormir donne une pénalité d'endurance ; une barre protéinée après l'entraînement divise le temps de récupération par deux (Red Bull, 3 déc. 2026)",
+      "url": "https://www.redbull.com/gb-en/gta-6-daily-routine-guide"
+    },
+    {
+      "fait": "Une appli santé du téléphone suit la condition physique et le sommeil ; le jeu indique si le personnage est bien reposé (Gamewave, 8 sept. 2026)",
+      "url": "https://gamewave.fr/gta-6/attention-a-la-fatigue-de-vos-personnages-sous-peine-de-rater-vos-braquages-dans-gta-6/"
+    },
+    {
+      "fait": "Le statut de faim se lit aussi dans l'appli Fitness du téléphone et dans les Rappels ; dormir efface l'état Tired (AllThings.how)",
+      "url": "https://allthings.how/?p=372941"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "Tu oublies de manger dans GTA 6 ? Ta santé se bloque.",
+      "voix_jeu": "[curious] Tu oublies de manger dans GTA 6 ? [short pause] Ta santé se bloque.",
+      "visuels": [
+        "officiel:#LT-027",
+        "officiel:#XL-276"
+      ],
+      "gros": "SANTÉ BLOQUÉE|DANS GTA 6",
+      "seed": 11
+    },
+    {
+      "voix": "Trop de repas sautés, ta santé ne remonte plus. Menu pause, onglet Jason et Lucia : ligne Nutrition.",
+      "visuels": [
+        "officiel:#XL-085",
+        "pixabay:#26619"
+      ],
+      "document": {
+        "entete": "MENU PAUSE",
+        "titre": "JASON ET LUCIA",
+        "lignes": [
+          "SOMMEIL : [[fatigué]]",
+          "NUTRITION : [[affamé]]"
+        ],
+        "tampon": "SANTÉ BLOQUÉE"
+      },
+      "seed": 24
+    },
+    {
+      "voix": "Un : maintiens R1 pour manger.",
+      "visuels": [
+        "pixabay:#383258",
+        "officiel:#LT-006"
+      ],
+      "liste": {
+        "numero": 1,
+        "texte": "MAINTIENS|R1"
+      },
+      "seed": 37
+    },
+    {
+      "voix": "Mais ça ne suffit pas. Deux : dors dans ta planque, c'est gratuit.",
+      "voix_jeu": "[short pause] Mais ça ne suffit pas. Deux : dors dans ta planque, c'est gratuit.",
+      "visuels": [
+        "pixabay:#42966",
+        "officiel:#XL-157"
+      ],
+      "liste": {
+        "numero": 2,
+        "texte": "DORS EN|PLANQUE"
+      },
+      "seed": 50
+    },
+    {
+      "voix": "Trois : après le sport, une barre protéinée divise ta récupération par deux.",
+      "visuels": [
+        "pixabay:#148197",
+        "officiel:#T1-029"
+      ],
+      "liste": {
+        "numero": 3,
+        "texte": "BARRE|PROTÉINÉE"
+      },
+      "seed": 63
+    },
+    {
+      "voix": "Un sandwich coûte 5 dollars. Chez Lucia, les fruits sont gratuits.",
+      "voix_jeu": "[excited] Un sandwich coûte 5 dollars. Chez Lucia, les fruits sont gratuits.",
+      "visuels": [
+        "pixabay:#1019",
+        "officiel:#XL-276"
+      ],
+      "compteur": {
+        "valeur": 5,
+        "prefixe": "",
+        "suffixe": " $",
+        "label": "UN SANDWICH"
+      },
+      "seed": 76
+    },
+    {
+      "voix": "Et si tu ne dors jamais, tu perds de l'endurance.",
+      "visuels": [
+        "officiel:#XL-287",
+        "pixabay:#21118"
+      ],
+      "lieu": "BAYSIDE · LUCIA",
+      "seed": 89
+    },
+    {
+      "voix": "En vrai, ta santé se bloque quand…",
+      "voix_jeu": "[dramatically] En vrai, ta santé se bloque quand…",
+      "visuels": [
+        "officiel:#LT-006",
+        "officiel:#XL-400"
+      ],
+      "seed": 102
+    }
+  ],
+  "format": "guide",
+  "theme": "data",
+  "apprend": [
+    "Si tu sautes trop de repas, ta santé arrête de se régénérer : on mange en maintenant R1 jusqu'à « Hunger Satiated ».",
+    "Le lit de ta planque est gratuit : Lucia a le sien à Bayside Apartments 201, Jason chez lui aux Keys, et dormir redonne santé et concentration.",
+    "Une barre protéinée après l'entraînement divise le temps de récupération par deux, et la corbeille de fruits de Lucia est gratuite."
+  ]
+}

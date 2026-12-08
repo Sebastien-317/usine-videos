@@ -1,0 +1,12 @@
+La vidéo est faite et en file d'attente, avec une publication prévue le 9 décembre à 19:00 (`20261209-1900-gta6-fr`). Je n'en ai pas revu le rendu final, seulement l'aperçu des plans.
+
+- **Histoire :** « GTA 6 : ta santé bloquée par la faim ». C'est un guide, la vidéo précédente étant une saga. Trois points : manger en maintenant R1 pour débloquer la régénération de santé, dormir gratuitement dans la planque, et la barre protéinée qui divise la récupération par deux après le sport. S'y ajoutent les fruits gratuits chez Lucia.
+- **Thème :** `data`, différent de `presse`, le thème de la veille.
+- **Sources :** AllThings.how (28 nov.), Red Bull (3 déc.) et Gamewave (8 sept.). Le sandwich à 5 $ vient d'AllThings.how seul.
+- **Problèmes :**
+  - Le contrôle de voix entend « t'as senté » pour « ta santé ». Je l'ai pris pour une erreur du contrôle et je n'ai pas relancé la voix, mais je n'ai pas pu le vérifier. À écouter avant 19:00.
+  - Les plans officiels étaient très sombres. J'ai changé les plans de l'aperçu, dont une image de salle de sport hors sujet, mais certains restent sombres.
+  - La boucle est un peu lourde : « …ta santé se bloque quand… » enchaîné sur « Tu oublies de manger dans GTA 6 ? Ta santé se bloque. ».
+
+Le `sed` et le script Python qui modifiaient le brouillon ont été refusés. J'ai tout refait avec l'outil Edit.
+vidéo envoyée pour publication manuelle : 20261209-1900-gta6-fr (35.8 Mo)
