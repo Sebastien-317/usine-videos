@@ -1,0 +1,42 @@
+{
+  "titre": "98 % des joueurs n'ont pas fini GTA 6 : toi non plus ?",
+  "format": "chiffre",
+  "theme": "neon",
+  "apprend": [
+    "Au 28 novembre, seuls 1,7 % des joueurs PlayStation avaient fini la mission finale : ne pas avoir fini est la norme.",
+    "Le décrochage se joue au chapitre 3 : environ 40 % ont fini le chapitre 2, environ 10 % le chapitre 3.",
+    "Prévois environ 60 heures pour l'histoire ; avec 17,4 heures en quatre jours en moyenne, la plupart n'en ont pas fait le tiers."
+  ],
+  "legende": "GTA 6 : seulement 1,7 % des joueurs PlayStation ont fini l'histoire. Et le mur, c'est le chapitre 3. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Mission finale terminée par 1,7 % des joueurs PlayStation (environ 1 sur 60) au 28 nov. ; chapitre 2 terminé par 39,7 %, chapitre 3 par 9,6 % ; données SynchPulse (GGRecon, 29 nov. 2026)", "url": "https://www.ggrecon.com/articles/gta-6-players-finished-story-console-data/"},
+    {"fait": "Environ 60 heures pour terminer l'histoire principale (Journal du Geek, 18 nov. 2026)", "url": "https://www.journaldugeek.com/2026/11/18/quelle-est-la-duree-de-vie-de-gta-6-on-a-termine-lhistoire-voici-notre-compteur/"},
+    {"fait": "Plus de 39 millions de joueurs PS5, 17,4 heures de moyenne du 19 au 22 novembre 2026 (Journal du Geek, 24 nov. 2026)", "url": "https://www.journaldugeek.com/2026/11/24/gta-6-playstation-est-le-grand-gagnant-de-cette-histoire/"},
+    {"fait": "Quatre joueurs sondés par IGN ont fini la campagne en 42 h, 65 h, 72 h et 115 h (IBTimes UK, 21 nov. 2026)", "url": "https://www.ibtimes.co.uk/gta-6-main-campaign-playtime-four-player-runs-1833767"}
+  ],
+  "scenes": [
+    {"voix": "98 % des joueurs n'ont pas fini GTA 6. Toi non plus ?",
+     "voix_jeu": "[surprised] 98 % des joueurs n'ont pas fini GTA 6. [short pause] Toi non plus ?",
+     "visuels": ["officiel:#LT-027", "officiel:#XL-129", "officiel:#LT-006"], "gros": "98 % N'ONT PAS|FINI GTA 6"},
+    {"voix": "Sur PlayStation, au 28 novembre, seulement 1,7 % avaient atteint la mission finale.",
+     "visuels": ["officiel:sports car", "officiel:beach palm trees"], "lieu": "PLAYSTATION · 28 NOV.",
+     "compteur": {"valeur": 1.7, "suffixe": " %", "label": "ONT FINI L'HISTOIRE"}},
+    {"voix": "Le vrai mur, c'est le chapitre 3. Environ 40 % passent le chapitre 2, environ 10 % le chapitre 3.",
+     "voix_jeu": "[curious] Le vrai mur, c'est le chapitre 3. Environ 40 % passent le chapitre 2, environ 10 % le chapitre 3.",
+     "visuels": ["officiel:police chase night", "officiel:nightclub party"],
+     "duel": {"gauche": {"label": "CHAPITRE 2 FINI", "valeur": 40}, "droite": {"label": "CHAPITRE 3 FINI", "valeur": 10}, "suffixe": " %"}},
+    {"voix": "Pourquoi si peu ? Journal du Geek chiffre l'histoire à 60 heures.",
+     "visuels": ["officiel:#XL-129", "pixabay:game controller dark"],
+     "document": {"entete": "DURÉE", "titre": "L'HISTOIRE DE GTA 6", "lignes": ["Journal du Geek : [[60 heures]]"], "tampon": "ESTIMÉ"}},
+    {"voix": "Sony compte 17,4 heures par joueur en quatre jours. Moins d'un tiers.",
+     "voix_jeu": "[excited] Sony compte 17,4 heures par joueur en quatre jours. [short pause] Moins d'un tiers.",
+     "visuels": ["officiel:helicopter", "pixabay:calendar pages flipping"],
+     "compteur": {"valeur": 17.4, "suffixe": " H", "label": "PAR JOUEUR EN 4 JOURS"}},
+    {"voix": "Chez IGN, quatre joueurs ont mis de 42 à 115 heures. Rien ne presse.",
+     "visuels": ["officiel:#XL-189", "officiel:#XL-287", "officiel:#XL-143"],
+     "coupure": {"source": "IBTimes UK", "date": "21 NOV. 2026", "titre": "IGN : quatre joueurs, de 42 h à 115 h"}},
+    {"voix": "Alors si tu n'as pas fini, tu fais partie de…",
+     "voix_jeu": "[dramatically] Alors si tu n'as pas fini, tu fais partie de…",
+     "visuels": ["officiel:#LT-006"]}
+  ]
+}
