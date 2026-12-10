@@ -1,0 +1,40 @@
+{
+  "titre": "GTA 6 : ta voiture volée peut disparaître",
+  "format": "guide",
+  "theme": "terminal",
+  "apprend": [
+    "Une voiture volée non enregistrée peut être perdue pour de bon : le premier enregistrement, chez Moses au chapitre 2, est gratuit.",
+    "WAiNK (haut sur la croix, puis R1) affiche le traceur, la valeur de revente et le coût d'enregistrement avant le vol.",
+    "Un traceur rouge prévient la police après environ 5 secondes sous le seuil de vitesse, et le jaune seulement à l'arrêt complet."
+  ],
+  "legende": "GTA 6 : ta voiture volée peut disparaître pour de bon. Scanne le traceur avant de la prendre. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Scan WAiNK : haut du D-pad puis R1/RB, indique verrouillage, alarme, traceur, valeur de revente, coût d'enregistrement ; voiture non enregistrée abandonnée ou perdue : perdue définitivement ; premier enregistrement gratuit chez Moses au chapitre 2 ; Pay 'n' Spray dès le chapitre 3 (Player.One, 25 nov. 2026)", "url": "https://www.player.one/gta-6-car-theft-guide-how-scan-trackers-waink-register-stolen-cars-stop-them-disappearing-164631"},
+    {"fait": "Traceur jaune : signale la voiture complètement à l'arrêt quelques secondes ; rouge : alerte si sous le seuil de vitesse environ 5 secondes, un accrochage ou un virage bloqué suffit ; rouge impossible à vendre ou garder avant le job Mamba GT de Randy ; scanner avant de voler (Games.gg, mis à jour le 10 déc. 2026)", "url": "https://games.gg/grand-theft-auto-vi/guides/how-vehicle-trackers-work-grand-theft-auto-6/"},
+    {"fait": "Scooterbros peut livrer un véhicule presque n'importe où sur la carte, inutilisable quand on est recherché, et coûte de l'argent ; le nombre de véhicules dépend du nombre de garages (ActuGaming, 19 nov. 2026)", "url": "https://www.actugaming.net/?p=834089"},
+    {"fait": "Voler le véhicule puis le passer au Pay'n Spray ou chez un receleur pour changer les plaques ; sans cela la voiture peut disparaître si elle n'est pas laissée dans un garage privé (Gameblog, modifié le 8 déc. 2026)", "url": "https://www.gameblog.fr/jeu-video/ed/astuces/gta-6-guide-voiture-vehicule-727229"}
+  ],
+  "scenes": [
+    {"voix": "Dans GTA 6, ta voiture volée peut disparaître pour de bon.", "voix_jeu": "[curious] Dans GTA 6, ta voiture volée peut disparaître pour de bon.",
+     "visuels": ["officiel:#XL-131", "officiel:#XL-247"], "gros": "VOITURE VOLÉE|DANS GTA 6"},
+    {"voix": "Non enregistrée, elle est perdue. Chez Moses, la première est gratuite.",
+     "visuels": ["officiel:#XL-140", "pixabay:#24125"],
+     "document": {"entete": "GARAGE", "titre": "TA VOITURE VOLÉE", "lignes": ["Enregistrée : [[gardée]]", "Non enregistrée : [[perdue]]"], "tampon": "À ENREGISTRER"}},
+    {"voix": "Un : scanne avant de voler. Haut sur la croix, puis R1.",
+     "visuels": ["pixabay:#142641", "officiel:#XL-218"], "liste": {"numero": 1, "texte": "SCANNE|AVANT"}},
+    {"voix": "Deux : regarde le traceur. Rouge, impossible à garder avant Mamba GT.",
+     "voix_jeu": "[short pause] Deux : regarde le traceur. Rouge, impossible à garder avant Mamba Djî-Tî.",
+     "visuels": ["officiel:#XL-250", "pixabay:#7012", "officiel:#XL-227"], "liste": {"numero": 2, "texte": "LIS LE|TRACEUR"}},
+    {"voix": "Trois : enregistre-la au Pay 'n' Spray, dès le chapitre 3.",
+     "voix_jeu": "Trois : enregistre-la au Pé-n-Sprè, dès le chapitre 3.",
+     "visuels": ["officiel:#XL-136", "pixabay:#2030"], "liste": {"numero": 3, "texte": "ENREGISTRE|LA"}},
+    {"voix": "Un traceur rouge te dénonce après 5 secondes trop lent.",
+     "voix_jeu": "[excited] Un traceur rouge te dénonce après 5 secondes trop lent.",
+     "visuels": ["officiel:#XL-249", "pixabay:#5715"], "compteur": {"valeur": 5, "prefixe": "", "suffixe": " s", "label": "TROP LENT = ALERTE"}},
+    {"voix": "Scooterbros te l'apporte, sauf si tu es recherché.",
+     "voix_jeu": "Scoutère Brosse te l'apporte, sauf si tu es recherché.",
+     "visuels": ["officiel:#XL-137", "pixabay:#9473"], "lieu": "SCOOTERBROS · GARAGE"},
+    {"voix": "Voilà pourquoi, avant de prendre le volant…", "voix_jeu": "[dramatically] Voilà pourquoi, avant de prendre le volant…",
+     "visuels": ["officiel:#XL-130", "officiel:#XL-300"]}
+  ]
+}
