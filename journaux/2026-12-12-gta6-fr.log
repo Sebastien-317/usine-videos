@@ -1,0 +1,10 @@
+La vidéo du jour est rendue et ajoutée à la file d'attente pour 19:00 aujourd'hui (id `20261212-1900-gta6-fr`).
+
+- **Sujet :** « GTA 6 plante en mission ? Le patch du 8 décembre ». La vidéo explique que la mise à jour 1.003.001 corrige trois missions (Fully Catered, Power Play, The Cartel Heist) et améliore l'autosave. Elle indique aussi qu'elle pèse 1,77 Go sur Xbox et arrive par vagues sur PS5.
+- **Format et thème :** `decryptage`, thème `dossier`. Le dernier guide (`terminal`) datait de hier, donc celle-ci est une actu, dans un autre format et un autre thème.
+- **Sources :** Game Informer, Beebom, Digital Trends et Insider Gaming, toutes lues aujourd'hui. Seul Insider Gaming donne 612 Mo pour la mise à jour PS5, Beebom donne 643,1 Mo. La vidéo n'en cite donc aucun, seulement les 1,77 Go de la version Xbox.
+- **Validation :** validé, 460 caractères de voix.
+- **Visuels :** j'ai remplacé les plans trop sombres de la planche par des plans officiels, puis refait l'aperçu. Je n'ai pas rouvert la nouvelle planche pour la contrôler.
+- **Voix :** le contrôle a mal entendu « Ton GTA 6 » et « Installe » sur le premier aperçu. Je n'ai pas relancé de correction de `voix_jeu`, donc la prononciation de ces deux passages n'est pas vérifiée.
+- **Pas de commit :** je n'ai rien commité.
+vidéo envoyée pour publication manuelle : 20261212-1900-gta6-fr (35.3 Mo)

@@ -1,0 +1,30 @@
+{
+  "titre": "GTA 6 plante en mission ? Le patch du 8 décembre",
+  "format": "decryptage",
+  "theme": "dossier",
+  "apprend": [
+    "Trois missions bloquaient ou plantaient avant le patch du 8 décembre : Fully Catered, Power Play et The Cartel Heist",
+    "L'autosave de GTA 6 ne marchait pas comme prévu : Rockstar dit seulement l'avoir améliorée",
+    "La mise à jour 1.003.001 pèse 1,77 Go sur Xbox et arrive par vagues sur PS5"
+  ],
+  "legende": "GTA 6 : ton jeu plante en mission ? Rockstar vient de corriger trois missions et l'autosave. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Fully Catered apparaissait en double dans la liste et plantait à la fin ; Power Play : impossible de photographier les objets ou retourner le tableau blanc ; The Cartel Heist : sacs d'explosifs manquants après une mort", "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model"},
+    {"fait": "Mise à jour 1.003.001 du 8 décembre 2026, 1,77 Go sur Xbox, PS5 en déploiement progressif ; autosaves qui ne fonctionnaient pas comme prévu", "url": "https://beebom.com/gta-6-december-8-update-930-087-001-released/"},
+    {"fait": "Troisième patch majeur ; missions des chapitres 3 et 4 ; vérifier manuellement les mises à jour si les automatiques sont désactivées", "url": "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs"},
+    {"fait": "Update 930.087.001 : PS5 612 Mo, Xbox 1,77 Go ; autosave améliorée ; correctifs de missions", "url": "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/"}
+  ],
+  "scenes": [
+    {"voix": "Ton GTA 6 plante en pleine mission ? Voilà pourquoi.", "voix_jeu": "[curious] Ton GTA 6 plante en pleine mission ? Voilà pourquoi.",
+     "visuels": ["officiel:#LT-027", "officiel:#XL-250"], "gros": "TON GTA 6|PLANTE ?"},
+    {"voix": "Le 8 décembre, 3 gros patchs déjà.", "visuels": ["officiel:#XL-279", "pixabay:game controller dark"], "compteur": {"valeur": 3, "suffixe": "", "label": "GROS PATCHS"}},
+    {"voix": "Fully Catered s'affichait en double, puis plantait à la fin.", "voix_jeu": "[short pause] Fully Catered s'affichait en double, puis plantait à la fin.", "visuels": ["officiel:#XL-218", "pixabay:office night empty"],
+     "document": {"entete": "CORRECTIF", "titre": "FULLY CATERED", "lignes": ["Liste : [[en double]]", "Fin de mission : [[plantage]]"]}},
+    {"voix": "Power Play : impossible de photographier les objets.", "visuels": ["officiel:#XL-287", "officiel:#XL-189"],
+     "coupure": {"source": "Game Informer", "date": "8 DÉC. 2026", "titre": "Power Play : le tableau blanc se retourne enfin"}},
+    {"voix": "Sauf que ta sauvegarde trinquait aussi : l'autosave ne marchait pas comme prévu.", "voix_jeu": "[surprised] Sauf que ta sauvegarde trinquait aussi : l'autosave ne marchait pas comme prévu.", "visuels": ["officiel:#XL-331", "officiel:#XL-367"]},
+    {"voix": "À The Cartel Heist, mourir laissait la camionnette sans sacs d'explosifs.", "visuels": ["officiel:helicopter", "pixabay:hotel corridor night"]},
+    {"voix": "Installe la 1.003.001 : 1,77 Go sur Xbox.", "voix_jeu": "[excited] Installe la 1.003.001 : 1,77 Go sur Xbox.", "visuels": ["officiel:beach palm trees", "pixabay:game controller dark"], "tampon": "À INSTALLER", "tamponMot": "Installe"},
+    {"voix": "Rien sur PS5 ? Rockstar livre par vagues, alors si ça plante encore…", "visuels": ["officiel:#LT-006", "officiel:#XL-248"]}
+  ]
+}
