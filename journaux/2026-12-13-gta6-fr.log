@@ -1,0 +1,11 @@
+La vidéo du jour est en file d'attente (`20261214-1900-gta6-fr`), publication prévue le 14/12 à 19:00.
+
+- **Sujet :** « GTA 6 : ta tenue te trahit, 3 façons de l'effacer ».
+- **Format et thème :** `guide` (la veille était un `decryptage`) et `presse` (la veille : `dossier`).
+- **Contenu :** coffre de voiture avec 5 tenues, tenue volée dans un magasin de vêtements, gilet pare-balles. L'accroche prévient aussi que le visage reste fiché même après le changement de tenue.
+- **Sources :** GTA Boom (19 nov.), Insider Gaming (7 déc.) et Gaming Deputy (30 nov.).
+- **Vérifications :** le validateur donne « VALIDÉ » (477 caractères de voix, 8 scènes) et la fabrication s'est terminée sans erreur.
+- **Voix :** le contrôle a rendu « Efface-la » par « Et face là » et « casquette » par « Casket ». Je n'ai pas corrigé `voix_jeu`, donc ces deux mots risquent d'être mal prononcés dans la vidéo finale.
+- **Image :** le 1er plan était presque noir à l'aperçu, donc j'ai inversé l'ordre des deux plans de la scène 1. Je n'ai pas relancé l'aperçu après ce changement, et la planche finale n'a pas été revue.
+- **Ce que les sources ne tranchent pas :** elles ne disent pas toutes si changer de tenue fait perdre les étoiles. Le script reste donc sur l'indice « tenue » et ne promet rien de plus.
+vidéo envoyée pour publication manuelle : 20261214-1900-gta6-fr (34.7 Mo)

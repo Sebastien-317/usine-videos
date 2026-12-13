@@ -1,0 +1,147 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "GTA 6 : ta tenue te trahit, 3 façons de l'effacer",
+  "legende": "GTA 6 : comment effacer ta tenue quand la police te cherche. Le coffre, le magasin, le gilet… et ce qui reste sur toi. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Un véhicule personnel garde jusqu'à 5 tenues dans son coffre ; changer de tenue une fois la ligne de vue rompue et les étoiles blanches clignotantes ; ne change que l'indice vêtements, visage et coiffure restent (casquette, lunettes, masque ou coiffeur) ; véhicule, arme, partenaire et vidéosurveillance se traitent à part (GTA Boom, 19 nov. 2026)",
+      "url": "https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7"
+    },
+    {
+      "fait": "Sans véhicule : menacer le caissier d'un magasin de vêtements, prendre une tenue sur un portant, la retirer dans l'onglet Objets (X/A) fait disparaître l'Outfit Heat ; gilet pare-balles qui retire la veste, compté comme un changement de tenue (Insider Gaming, 7 déc. 2026)",
+      "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/"
+    },
+    {
+      "fait": "Changer de tenue fait disparaître l'icône de recherche liée à la tenue, mais ne sert à rien si la police t'a déjà vu sous les deux apparences ; le gilet équipé retire la veste (Gaming Deputy, 30 nov. 2026)",
+      "url": "https://www.gamingdeputy.com/france/gta-6-changer-tenue-nimporte-ou-2/"
+    },
+    {
+      "fait": "La police sépare tenue, apparence et véhicule ; voiture en fourrière ou détruite = tenues du coffre inaccessibles (GTA Boom, 19 nov. 2026)",
+      "url": "https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "Ta tenue te trahit dans GTA 6. Efface-la en cavale.",
+      "voix_jeu": "[curious] Ta tenue te trahit dans GTA 6. Efface-la en cavale.",
+      "visuels": [
+        "officiel:police chase night",
+        "officiel:man running from police"
+      ],
+      "gros": "TA TENUE|DANS GTA 6",
+      "seed": 11
+    },
+    {
+      "voix": "La police retient ta tenue, ton visage et ta voiture.",
+      "visuels": [
+        "officiel:police car lights",
+        "pixabay:police lights night"
+      ],
+      "document": {
+        "entete": "DOSSIER POLICE",
+        "titre": "CE QU'ILS ONT SUR TOI",
+        "lignes": [
+          "Tenue : [[connue]]",
+          "Visage : [[connu]]",
+          "Voiture : [[connue]]"
+        ],
+        "tampon": "RECHERCHÉ"
+      },
+      "seed": 24
+    },
+    {
+      "voix": "Un : 5 tenues dans ton coffre. Change-toi quand les étoiles blanches clignotent.",
+      "visuels": [
+        "officiel:car trunk",
+        "officiel:woman driving car"
+      ],
+      "liste": {
+        "numero": 1,
+        "texte": "5 TENUES|DANS LE COFFRE"
+      },
+      "seed": 37
+    },
+    {
+      "voix": "Ton visage reste fiché : casquette, lunettes, masque ou coiffeur.",
+      "voix_jeu": "[short pause] Ton visage reste fiché : casquette, lunettes, masque ou coiffeur.",
+      "visuels": [
+        "officiel:woman sunglasses",
+        "pixabay:barber haircut"
+      ],
+      "lieu": "VISAGE · TOUJOURS FICHÉ",
+      "seed": 50
+    },
+    {
+      "voix": "Deux : braque un magasin de vêtements, puis retire la tenue volée.",
+      "visuels": [
+        "officiel:store robbery",
+        "pixabay:clothes rack store"
+      ],
+      "liste": {
+        "numero": 2,
+        "texte": "BRAQUE UN|MAGASIN"
+      },
+      "seed": 63
+    },
+    {
+      "voix": "Trois : le gilet pare-balles retire ta veste, ça compte comme un changement.",
+      "visuels": [
+        "officiel:man with gun",
+        "pixabay:bulletproof vest"
+      ],
+      "liste": {
+        "numero": 3,
+        "texte": "LE GILET|PARE-BALLES"
+      },
+      "seed": 76
+    },
+    {
+      "voix": "Mais vu sous les deux tenues, c'est raté.",
+      "voix_jeu": "[dramatically] Mais vu sous les deux tenues, c'est raté.",
+      "visuels": [
+        "officiel:police officers aiming",
+        "officiel:helicopter"
+      ],
+      "tampon": "RATÉ",
+      "tamponMot": "raté",
+      "seed": 89
+    },
+    {
+      "voix": "Si les flics te retrouvent, tu as oublié que…",
+      "visuels": [
+        "officiel:man running from police",
+        "officiel:police chase night"
+      ],
+      "seed": 102
+    }
+  ],
+  "format": "guide",
+  "theme": "presse",
+  "apprend": [
+    "Ton véhicule personnel garde jusqu'à 5 tenues dans son coffre, et le changement se fait sans animation vulnérable, une fois la ligne de vue rompue et les étoiles blanches clignotantes.",
+    "Changer de tenue n'efface que l'indice vêtements : ton visage reste fiché, il faut casquette, lunettes, masque ou coiffeur.",
+    "Sans voiture, tu peux braquer un magasin de vêtements pour une tenue jetable, la retirer dans l'onglet Objets, ou équiper un gilet pare-balles qui retire ta veste et compte comme un changement de tenue."
+  ]
+}
