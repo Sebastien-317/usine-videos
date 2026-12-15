@@ -1,0 +1,33 @@
+{
+  "titre": "Ton GTA 6 PC en janvier ? Pas confirmé",
+  "format": "mythe",
+  "theme": "terminal",
+  "apprend": [
+    "Le « PC début 2027 » vient de GamesBeat et de quatre sources anonymes : ni Rockstar ni Take-Two ne l'ont confirmé.",
+    "Rockstar n'a annoncé ni date, ni prix, ni configuration, ni fiche Steam pour un GTA 6 PC, alors que GTA 5 a attendu environ 19 mois sur PC et Red Dead 2 environ 12.",
+    "Le multijoueur de GTA 6 est une « attente » de Bloomberg pour 2027, pas une date, et Rockstar décrit le jeu comme solo : une version PC proposée aujourd'hui en téléchargement n'est pas officielle."
+  ],
+  "legende": "GTA 6 PC : la sortie en janvier 2027 n'est pas confirmée. Ce que Rockstar a vraiment dit, et ce qu'il ne faut pas télécharger. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Rockstar n'a annoncé aucune version PC, ni prix, ni configuration, ni fiche Steam, Epic ou Rockstar Launcher ; GamesBeat (13 oct., mis à jour le 18 nov.) évoque le premier trimestre 2027 d'après quatre sources anonymes, non confirmé (IBTimes UK, 20 nov. 2026)", "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"},
+    {"fait": "GTA 5 : consoles le 17 septembre 2013, PC le 14 avril 2015 (environ 19 mois) ; Red Dead Redemption 2 : 26 octobre 2018 puis 5 novembre 2019 (environ 12 mois) (IBTimes UK, 20 nov. 2026)", "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"},
+    {"fait": "Rockstar n'a pas annoncé de date PC ; la fenêtre du T1 2027 est de la spéculation selon GamesBeat, quatre sources de l'industrie (VICE, 20 nov. 2026)", "url": "https://www.vice.com/en/article/gta-6-pc-online-release-date/"},
+    {"fait": "GTA 6 Online : Jason Schreier (Bloomberg) attend le multijoueur en 2027, Bloomberg précise qu'il s'agit d'une « expectation » et non d'une date ; Rockstar décrit GTA 6 comme « single player experience » (VICE, 20 nov. 2026)", "url": "https://www.vice.com/en/article/gta-6-pc-online-release-date/"}
+  ],
+  "scenes": [
+    {"voix": "Ton GTA 6 PC en janvier ? Tout le monde y croit.", "voix_jeu": "[curious] Ton GTA 6 PC en janvier ? Tout le monde y croit.",
+     "visuels": ["officiel:#XL-131", "officiel:#LT-023"], "gros": "GTA 6 PC|EN JANVIER ?"},
+    {"voix": "L'info vient de GamesBeat : 4 sources anonymes.", "visuels": ["pixabay:#26537", "pixabay:#289011"],
+     "compteur": {"valeur": 4, "suffixe": "", "label": "SOURCES ANONYMES"}},
+    {"voix": "Chez Rockstar ? Aucune date, aucun prix, aucune fiche Steam.", "voix_jeu": "[short pause] Chez Rockstar ? Aucune date, aucun prix, aucune fiche Steam.", "visuels": ["officiel:#XL-287", "pixabay:#10822"],
+     "document": {"entete": "ROCKSTAR", "titre": "VERSION PC", "lignes": ["Date : [[aucune]]", "Prix : [[aucun]]", "Fiche Steam : [[aucune]]"]}},
+    {"voix": "Sauf que GTA 5 a attendu 19 mois sur PC. Red Dead 2, 12.", "voix_jeu": "[surprised] Sauf que GTA 5 a attendu 19 mois sur PC. Red Dead 2, 12.", "visuels": ["officiel:#XL-207", "pixabay:#9085"],
+     "duel": {"gauche": {"label": "GTA 5 (MOIS)", "valeur": 19}, "droite": {"label": "RED DEAD 2 (MOIS)", "valeur": 12}, "suffixe": " mois"}},
+    {"voix": "Verdict : janvier, ce n'est pas confirmé.", "visuels": ["officiel:#XL-159", "pixabay:#64597"],
+     "lieu": "VERDICT · LE PC", "tampon": "PAS CONFIRMÉ", "tamponMot": "confirmé"},
+    {"voix": "GTA 6 Online ? Bloomberg l'attend en 2027, une attente, pas une date.", "voix_jeu": "[dramatically] GTA 6 Online ? Bloomberg l'attend en 2027, une attente, pas une date.", "visuels": ["officiel:nightclub party", "pixabay:newspaper printing"],
+     "coupure": {"source": "VICE", "date": "20 NOV. 2026", "titre": "Le multijoueur de GTA 6 : une attente, pas une date"}},
+    {"voix": "Aucune version PC officielle : méfie-toi des liens qui en promettent.", "visuels": ["officiel:woman holding gun", "pixabay:hacker hoodie dark"]},
+    {"voix": "Pour l'instant, c'est PS5 ou Xbox. Et tout repose sur une seule question…", "visuels": ["officiel:beach palm trees", "officiel:man driving fast car"]}
+  ]
+}
