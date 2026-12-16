@@ -1,0 +1,28 @@
+{
+  "titre": "Tes garages dans GTA 6 : n'achète rien avant ça",
+  "format": "guide",
+  "theme": "neon",
+  "apprend": [
+    "Quatre garages sont gratuits via l'histoire et offrent 8 places en tout ; Pegassi Residences en donne 3, au chapitre 5.",
+    "Les 8 garages à acheter n'ont qu'une place chacun et coûtent 200 000 $ au total, de 5 000 $ à 50 000 $.",
+    "Le rabais de 20 % de BuckMe Gold (160 000 $ au lieu de 200 000 $) exige 100 000 $ dans l'épargne familiale ; sans place libre, tu ne peux pas enregistrer une voiture."
+  ],
+  "legende": "GTA 6 : combien coûtent vraiment tes garages, et lesquels sont gratuits. Quatre garages offerts, huit à 200 000 $ au total… et un rabais qui demande 100 000 $. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {"fait": "Garages débloqués au chapitre 2 après la mission Véhicule quotidien (Moses) ; Station de Port Gellhorn gratuit ; 8 garages achetables via l'appli Vice City Real Estate de 5 000 $ à 50 000 $ ; 100 000 $ en épargne familiale BuckMe donnent BuckMe Gold et 20 % de réduction ; 4 garages gratuits d'histoire, dont Pegassi Residences (3 places, chapitre 5) (Red Bull, 8 déc. 2026)", "url": "https://www.redbull.com/fr-fr/gta-6-garder-voitures-garages-guide"},
+    {"fait": "Les 8 garages achetables font 1 place chacun, 200 000 $ au total, 160 000 $ avec BuckMe Gold ; garages gratuits : Port Gellhorn Station 1, Thompson Court 2, NE 15th Street 2, Pegassi Residences 3 ; il faut une place libre pour enregistrer une voiture (PowerUp Gaming, 21 nov. 2026, mis à jour le 24)", "url": "https://powerupgaming.co.uk/2026/11/21/gta-6-how-to-buy-garages-and-store-your-cars/"},
+    {"fait": "Tableau des 8 garages : Mitchell Auto Center 5 000 $ (4 000 $ avec rabais) jusqu'à Atlantic Court 50 000 $ (40 000 $) ; total 200 000 $ / 160 000 $ ; garages offerts en récompense de quêtes annexes (Del Rio, Southside Storage, Domestic Timbers) (KeenGamer, 2 déc. 2026)", "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"},
+    {"fait": "Port Gellhorn Station Garage offert par Moses après Daily Driver, chapitre 2 ; autres garages à l'achat via Vice City Real Estate (Gaming Deputy, 6 déc. 2026)", "url": "https://www.gamingdeputy.com/france/gta-6-debloquer-garages-stocker-voitures/"}
+  ],
+  "scenes": [
+    {"voix": "Tes garages dans GTA 6 coûtent 200 000 $. Pas tous.", "voix_jeu": "[curious] Tes garages dans GTA 6 coûtent 200 000 $. [short pause] Pas tous.",
+     "visuels": ["officiel:man stealing sports car", "officiel:sports car driving"], "gros": "TES GARAGES|DANS GTA 6"},
+    {"voix": "Sans place libre, aucune voiture ne s'enregistre.", "visuels": ["officiel:car parked garage", "pixabay:parking garage night"], "lieu": "LEONIDA · TON GARAGE"},
+    {"voix": "Un : le premier est gratuit, chapitre 2, à Port Gellhorn.", "voix_jeu": "[excited] Un : le premier est gratuit, au chapitre deux, à Port Gellhorn.", "visuels": ["officiel:man handing car keys", "officiel:car mechanic garage"], "liste": {"numero": 1, "texte": "LE 1ER|EST GRATUIT"}},
+    {"voix": "Mais les huit garages à acheter n'ont qu'une place chacun.", "voix_jeu": "[short pause] Mais les huit garages à acheter n'ont qu'une place chacun.", "visuels": ["officiel:row of parked cars", "pixabay:car garage door"], "document": {"entete": "VICE CITY REAL ESTATE", "titre": "GARAGES À ACHETER", "lignes": ["Places : [[une seule]] chacun", "Prix : [[à payer]] cash"], "tampon": "CHER"}},
+    {"voix": "Deux : quatre garages d'histoire sont offerts, dont un de trois places.", "visuels": ["officiel:luxury car showroom", "officiel:sports car night"], "liste": {"numero": 2, "texte": "4 GARAGES|OFFERTS"}},
+    {"voix": "Trois : les huit coûtent 200 000 $, ou 160 000 $ avec BuckMe Gold.", "visuels": ["officiel:stack of cash", "pixabay:money counting"], "liste": {"numero": 3, "texte": "BUCKME|GOLD"}},
+    {"voix": "Mais Gold exige 100 000 $ dans ton épargne.", "voix_jeu": "[dramatically] Mais Gold exige 100 000 $ dans ton épargne.", "visuels": ["officiel:woman holding cash", "pixabay:safe door money"], "compteur": {"valeur": 100, "prefixe": "", "suffixe": " 000 $", "label": "À DÉPOSER POUR LE GOLD"}},
+    {"voix": "Avant de payer, cherche la quête qui t'offre un garage, parce que…", "visuels": ["officiel:man stealing sports car", "officiel:sports car driving"]}
+  ]
+}
