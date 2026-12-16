@@ -1,12 +1,8 @@
-La vidéo du jour est dans la file d'attente, prévue le 16/12 à 19:00 (`20261216-1900-gta6-fr`).
+Je n'ai produit aucune vidéo, parce que celle du 2026-12-16 existe déjà.
 
-- **Histoire :** « Tes garages dans GTA 6 : n'achète rien avant ça ». Le premier garage est gratuit (chapitre 2). Quatre garages d'histoire sont offerts, pour 8 places. Les 8 garages à acheter n'ont qu'une place chacun et coûtent 200 000 $ au total. Le rabais BuckMe Gold (160 000 $) exige 100 000 $ dans l'épargne familiale.
-- **Format et thème :** `guide` en `neon`. La veille, c'était un `mythe` en `terminal`.
-- **Sources :** Red Bull (8 déc.), PowerUp Gaming, KeenGamer (2 déc.) et Gaming Deputy (6 déc.). Les prix et le rabais viennent de PowerUp et KeenGamer.
-- **Points à connaître :**
-  - Les sources ne disent pas si les 100 000 $ déposés sont récupérables, donc la vidéo ne l'affirme pas.
-  - GTABase, PlayNews et Dot Esports m'ont renvoyé une erreur 403, donc je ne les ai pas utilisés.
-  - Un plan Pixabay hors sujet (un vitrail d'église) a été remplacé par une recherche « coffre-fort ».
-  - Le contrôle de la voix n'a rien révélé de gênant.
-  - Le validateur signale que la phrase de fin et l'accroche s'enchaînent un peu sèchement à la boucle. J'ai gardé la formule.
-vidéo envoyée pour publication manuelle : 20261216-1900-gta6-fr (34.6 Mo)
+- **Déjà en place :** `historique.jsonl` contient une entrée datée du 2026-12-16 : « Tes garages dans GTA 6 : n'achète rien avant ça » (guide, thème neon). `file_attente.py lister` la montre en attente pour 19:00 (`20261216-1900-gta6-fr`), et le brouillon `brouillons/2026-12-16-gta6-fr-1.json` est là aussi.
+- **Pourquoi je m'arrête :** le quota est de 1 vidéo par jour. Une deuxième sur le même créneau ferait un doublon, avec un autre garage ou une autre histoire sur la même file.
+- **Ce que je n'ai pas pu vérifier :** le dossier `sortie/` est absent de cette machine. Je n'ai donc pas pu contrôler que le fichier vidéo rendu existe. L'entrée de file est enregistrée, mais je ne peux pas confirmer que le rendu l'est aussi.
+- **Fichiers modifiés non commités :** `produire.sh` et `journaux/2026-12-16-gta6-fr.log`. Le journal est vide (0 octet). Je n'y ai pas touché.
+
+Si le rendu manque réellement, il faut relancer `./fabriquer.sh` sur le storyboard existant, sans réécrire un sujet.
