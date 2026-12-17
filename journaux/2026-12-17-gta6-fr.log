@@ -1,0 +1,14 @@
+Une vidéo est en file d'attente : « Pourquoi il neige dans GTA 6, mais pas chez toi », prévue le 17/12 à 19:00 (`20261217-1900-gta6-fr`).
+
+- **Format et thème :** `decryptage` en thème `terminal`. La vidéo de la veille était un `guide` en `neon`. Le validateur a passé : 473 caractères de voix, 8 scènes.
+- **Contenu :**
+  - Un moddeur a réveillé la neige cachée dans les fichiers du jeu le 5 décembre.
+  - Rockstar ne confirme que 4 météos et n'a annoncé ni neige ni GTA 6 Online avec date.
+  - La maison de Noël de Sunset Drive, à Key Lento, existe déjà dans la partie. On la scanne avec WAiNK, avec le bateau Rudolph Tao et le caniche festif.
+- **Sources principales :** Sortiraparis, Dexerto, Of Zen and Computing, Games.gg et Player.One, toutes lues aujourd'hui. Je n'ai pas gardé le détail de GTA Boom sur un build issu d'une fuite.
+- **Images :** les plans officiels étaient disponibles. J'ai remplacé les plans sombres ou hors sujet après la planche d'aperçu. Je n'ai pas rouvert la planche après ces remplacements.
+- **Voix :** `controle_voix.txt` donne un résultat correct. « GTA 6 » est lu « GTA VI », ce qui n'est pas une erreur.
+- **Incident :** le premier rendu a échoué parce que le champ `tampon` de la scène 5 avait un mauvais format. J'ai corrigé le brouillon, revalidé et relancé le rendu, qui a abouti (727 s).
+
+Les recherches du jour n'ont rien donné de daté du 17 décembre. J'ai donc retenu le sujet le plus récent utile au joueur.
+vidéo envoyée pour publication manuelle : 20261217-1900-gta6-fr (35.3 Mo)

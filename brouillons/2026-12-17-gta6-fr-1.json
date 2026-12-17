@@ -1,0 +1,38 @@
+{
+  "titre": "Pourquoi il neige dans GTA 6, mais pas chez toi",
+  "format": "decryptage",
+  "theme": "terminal",
+  "apprend": [
+    "La neige existe dans les fichiers de GTA 6 mais n'est pas accessible en jeu normal : un moddeur l'a réveillée avec un menu de mods le 5 décembre",
+    "Rockstar ne confirme que 4 météos (soleil, pluie, tempêtes tropicales, ouragans) et n'a annoncé ni neige ni GTA 6 Online avec date",
+    "Pour avoir du Noël dans ta partie dès maintenant : la maison de Noël de Sunset Drive à Key Lento, à scanner avec WAiNK, avec le bateau Rudolph Tao et le caniche festif"
+  ],
+  "legende": "GTA 6 : la neige existe dans les fichiers, mais pas dans ta partie. Rockstar n'a rien annoncé, et pourtant Noël est déjà dans ton jeu. #gta6 #gtavi #leonida #jeuxvideo",
+  "sources": [
+    {"fait": "Le moddeur Nima a posté des vidéos de Leonida sous la neige le 5 décembre ; il dit n'avoir rien ajouté, la neige est déjà dans le jeu mais inaccessible en conditions normales, réactivée avec un menu de mods ; Rockstar n'a rien annoncé ; la météo du téléphone ne montre que orages et ouragans", "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360732-gta-6-in-the-snow-leonida-is-blanketed-in-white-thanks-to-a-hidden-in-game-weather-system"},
+    {"fait": "La neige n'est pas dans le jeu actuel, un menu de mods l'a ramenée ; Nima dit qu'elle sortira avec GTA Online ; GTA 6 Online attendu en 2027 sans date officielle", "url": "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/"},
+    {"fait": "Météo confirmée : soleil, pluie, tempêtes tropicales, ouragans ; aucune neige ; aucun événement de fêtes annoncé pour GTA 6 Online", "url": "https://www.ofzenandcomputing.com/will-there-be-snow-in-leonida-in-gta-6-answered/"},
+    {"fait": "Maison de Noël sur Sunset Drive à Key Lento, au bord de l'eau ; scan WAiNK dans Curiosités ; bateau Nagasaki Rudolph Tao et caniche festif à scanner séparément ; la nuit pour voir les lumières", "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-christmas-house-in-gta-6/"},
+    {"fait": "La maison de Noël est présente depuis le lancement, décorée toute l'année, pas une mise à jour ; aucune mise à jour de Noël annoncée", "url": "https://www.player.one/gta-6-hidden-holiday-radio-ads-spark-speculation-about-secret-christmas-update-164784"}
+  ],
+  "scenes": [
+    {"voix": "Pourquoi il neige dans GTA 6, mais pas chez toi ?", "voix_jeu": "[curious] Pourquoi il neige dans GTA 6, mais pas chez toi ?",
+     "visuels": ["officiel:#LT-027", "officiel:#XL-276"], "gros": "NEIGE DANS|GTA 6 ?"},
+    {"voix": "Le 5 décembre, un moddeur poste Leonida sous la neige.",
+     "visuels": ["officiel:beach palm trees", "pixabay:snow falling city night"], "lieu": "LEONIDA · DÉCEMBRE"},
+    {"voix": "Il n'a rien ajouté. La neige dormait dans les fichiers.", "voix_jeu": "[short pause] Il n'a rien ajouté. La neige dormait dans les fichiers.",
+     "visuels": ["pixabay:hacker hoodie dark", "pixabay:computer code screen dark"],
+     "document": {"entete": "FICHIERS", "titre": "LA NEIGE EN VRAI", "lignes": ["Neige : [[dans les fichiers]]", "Accès normal : [[aucun]]", "Réveil : menu de mods"], "tampon": "CACHÉE"}},
+    {"voix": "Mais Rockstar ne confirme que 4 météos. Aucune n'est la neige.", "voix_jeu": "[curious] Mais Rockstar ne confirme que 4 météos. Aucune n'est la neige.",
+     "visuels": ["officiel:#T1-001", "officiel:#XL-299"], "compteur": {"valeur": 4, "prefixe": "", "suffixe": "", "label": "MÉTÉOS OFFICIELLES"}},
+    {"voix": "Le moddeur la voit arriver avec GTA 6 Online. Mais rien n'est annoncé.", "voix_jeu": "[excited] Le moddeur la voit arriver avec GTA 6 Online. [short pause] Mais rien n'est annoncé.",
+     "visuels": ["officiel:#XL-331", "officiel:#XL-332"], "tampon": "NON ANNONCÉ", "tamponMot": "annoncé"},
+    {"voix": "Noël, lui, est déjà là : une maison, Sunset Drive, Key Lento.", "voix_jeu": "[surprised] Noël, lui, est déjà là : une maison, Sunset Drive, Key Lento.",
+     "visuels": ["pixabay:christmas lights house night", "officiel:#XL-263"], "lieu": "KEY LENTO · SUNSET DRIVE"},
+    {"voix": "Scanne-la avec WAiNK, puis le bateau et le caniche. Va-y la nuit.", "voix_jeu": "[excited] Scanne-la avec WAiNK, puis le bateau et le caniche. Va-y la nuit.",
+     "visuels": ["officiel:#XL-279", "officiel:#T2-051"],
+     "document": {"entete": "WAINK", "titre": "ENTRÉES DE NOËL", "lignes": ["Maison : [[Curiosités]]", "Bateau : Rudolph Tao", "Chien : caniche festif"], "tampon": "À SCANNER"}},
+    {"voix": "Et au fond, la question que tout le monde se pose, c'est…", "voix_jeu": "[short pause] Et au fond, la question que tout le monde se pose, c'est…",
+     "visuels": ["officiel:#XL-130", "officiel:#XL-287"]}
+  ]
+}
