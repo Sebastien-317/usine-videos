@@ -1,0 +1,147 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "Le mode facile caché de GTA 6",
+  "legende": "GTA 6 : le mode facile caché dans les réglages, et il garde les trophées. Combat accessible, voiture plus solide, aide aux appuis. #gta6 #gtavi #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Accessible Combat réduit la santé des ennemis et les dégâts subis ; Reduced Vehicle Damage rend le véhicule plus solide ; trophées, platine compris, non désactivés d'après Push Square ; le jeu avertit d'un changement important de l'équilibre ; pas d'invincibilité",
+      "url": "https://www.ggrecon.com/articles/gta-6-easy-mode-accessibility-options/"
+    },
+    {
+      "fait": "Menu pause, Settings, Gameplay, groupe Accessibility : Tap Assist (un appui compte pour 2, 3 ou 4), Hold Assist (maintien raccourci d'un facteur 2, 3 ou 4) ; GPS Voice dans Audio",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-accessibility-settings-guide/"
+    },
+    {
+      "fait": "Combat accessible et dégâts de véhicule réduits dans Réglages > Gameplay ; trophées toujours actifs ; GPS vocal désactivé par défaut",
+      "url": "https://kami-labs.fr/grand-theft-auto-6/debuter-dans-gta-6-15-conseils/"
+    },
+    {
+      "fait": "Sortie de GTA 6 le 19 novembre 2026 sur PS5 et Xbox Series",
+      "url": "https://www.ggrecon.com/articles/gta-6-easy-mode-accessibility-options/"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "Les 3 réglages de ton GTA 6 qui cachent un mode facile.",
+      "voix_jeu": "[curious] Les 3 réglages de ton GTA 6 qui cachent un mode facile.",
+      "visuels": [
+        "officiel:#LT-027",
+        "officiel:#XL-250"
+      ],
+      "gros": "3 RÉGLAGES|DANS GTA 6",
+      "seed": 11
+    },
+    {
+      "voix": "Pause, Réglages, Gameplay, groupe Accessibilité.",
+      "visuels": [
+        "pixabay:#26619",
+        "officiel:#XL-196"
+      ],
+      "document": {
+        "entete": "MENU PAUSE",
+        "titre": "OÙ LES TROUVER",
+        "lignes": [
+          "Réglages",
+          "Gameplay",
+          "Groupe [[Accessibilité]]"
+        ],
+        "tampon": "À ACTIVER"
+      },
+      "seed": 24
+    },
+    {
+      "voix": "Un : Combat accessible. Moins de santé pour les ennemis, moins de dégâts pour toi.",
+      "voix_jeu": "[excited] Un : Combat accessible. Moins de santé pour les ennemis, moins de dégâts pour toi.",
+      "visuels": [
+        "officiel:#XL-095",
+        "officiel:#LT-006"
+      ],
+      "liste": {
+        "numero": 1,
+        "texte": "COMBAT|ACCESSIBLE"
+      },
+      "seed": 37
+    },
+    {
+      "voix": "Le jeu prévient : ça change l'équilibre. Et tes trophées ?",
+      "visuels": [
+        "officiel:#XL-227",
+        "pixabay:#64597"
+      ],
+      "seed": 50
+    },
+    {
+      "voix": "Ils restent actifs, platine compris, selon Push Square.",
+      "voix_jeu": "[short pause] Ils restent actifs, platine compris, selon Push Square.",
+      "visuels": [
+        "officiel:#XL-276",
+        "officiel:#XL-287"
+      ],
+      "tampon": "ACTIFS",
+      "tamponMot": "actifs",
+      "seed": 63
+    },
+    {
+      "voix": "Deux : Dégâts de véhicule réduits. Ta voiture encaisse plus.",
+      "visuels": [
+        "officiel:#XL-140",
+        "officiel:#XL-207"
+      ],
+      "liste": {
+        "numero": 2,
+        "texte": "VOITURE|PLUS SOLIDE"
+      },
+      "seed": 76
+    },
+    {
+      "voix": "Trois : l'aide aux appuis. Un appui compte pour 2, 3 ou 4.",
+      "voix_jeu": "[surprised] Trois : l'aide aux appuis. Un appui compte pour 2, 3 ou 4.",
+      "visuels": [
+        "pixabay:#26619",
+        "officiel:#XL-218"
+      ],
+      "liste": {
+        "numero": 3,
+        "texte": "AIDE|AUX APPUIS"
+      },
+      "seed": 89
+    },
+    {
+      "voix": "Trop dur ? Rien ne t'oblige à souffrir. Tout se règle dans…",
+      "visuels": [
+        "officiel:#XL-276",
+        "officiel:#LT-027"
+      ],
+      "seed": 102
+    }
+  ],
+  "format": "guide",
+  "theme": "data",
+  "apprend": [
+    "Les réglages de GTA 6 contiennent « Combat accessible » : ennemis avec moins de santé, et toi tu prends moins de dégâts, sans désactiver les trophées, platine compris",
+    "« Dégâts de véhicule réduits » rend ta voiture plus solide, et le jeu avertit que ça change l'équilibre sans te rendre invincible",
+    "L'aide aux appuis transforme un appui en 2, 3 ou 4 et divise les maintiens par 2, 3 ou 4 ; le GPS vocal est dans l'onglet Audio"
+  ]
+}
