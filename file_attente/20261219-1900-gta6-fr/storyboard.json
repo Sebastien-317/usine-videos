@@ -1,0 +1,148 @@
+{
+  "composition": "Doc",
+  "boucle": true,
+  "chaine": {
+    "id": "gta6-fr",
+    "nom": "DOSSIER JEU",
+    "langue": "fr-fr",
+    "voix": "ff_siwis",
+    "vitesse": 1.12,
+    "prononciation": {
+      "GTA 6": "gé-té-a sisse",
+      "GTA 5": "gé-té-a cinq",
+      "GTA": "gé-té-a",
+      "Take-Two": "Tèk-Tou",
+      "Xbox": "Ixe-bosse",
+      "Series": "Siriz"
+    },
+    "prononciation_elevenlabs": {
+      "GTA": "Gé-Té-A"
+    },
+    "moteur_voix": "elevenlabs",
+    "voix_elevenlabs": "3Tp5mYhT9wrfnry9pzvV",
+    "modele_elevenlabs": "eleven_v4"
+  },
+  "titre": "GTA 6 en promo à Noël ? Le verdict",
+  "legende": "GTA 6 en promo à Noël ? Rockstar dit non, mais un revendeur fait déjà 10 $ de moins sur PS5. Ce que ça change pour toi. #gta6 #gtavi #gta #jeuxvideo #gaming",
+  "sources": [
+    {
+      "fait": "Zelnick (CNBC) : aucun plan de remise sur GTA 6 pendant les fêtes ; certains revendeurs baissent parfois leurs prix, « I can't tell you what will happen » ; Standard 80 $, Ultimate 100 $ (Beebom, 11 août 2026)",
+      "url": "https://beebom.com/gta-6-likely-wont-get-a-christmas-discount-says-take-two-ceo/"
+    },
+    {
+      "fait": "« We establish our pricing and then storefronts can do what they wish » ; un revendeur qui baisse le prix réduit sa propre marge ; GTA V lancé à 59,99 $ en 2013, première remise numérique officielle notable fin 2015, plus de deux ans après (GTA Boom, 12 août 2026, mis à jour le 4 octobre)",
+      "url": "https://www.gtaboom.com/zelnick-warns-gta-6-fans-not-to-wait-for-a-holiday-price-drop-b05b"
+    },
+    {
+      "fait": "GTA 6 PS5 Standard numérique à 69,99 $ au lieu de 79,99 $ chez Woot, 13 % de remise, pas d'offre Xbox ni Ultimate, offre pouvant s'arrêter plus tôt si le stock est épuisé (Notebookcheck, 12 déc. 2026)",
+      "url": "https://www.notebookcheck.net/GTA-6-is-already-available-at-a-discount-just-weeks-after-launch.1476114.0.html"
+    },
+    {
+      "fait": "Promo chez Woot, 10 $ de moins sur PS5 (code numérique), valable jusqu'au 4 janvier, pas de version Xbox ; de grosses soldes de 25 à 50 % pourraient mettre des mois, voire des années (ComicBook, 15 déc. 2026)",
+      "url": "https://comicbook.com/gaming/news/gta-6-price-cut-sale-buy-ps5/"
+    }
+  ],
+  "scenes": [
+    {
+      "voix": "Aucune promo sur ton GTA 6 à Noël.",
+      "voix_jeu": "[curious] Aucune promo sur ton GTA 6 à Noël.",
+      "visuels": [
+        "officiel:#XL-189",
+        "officiel:#XL-143"
+      ],
+      "gros": "GTA 6 EN|PROMO ?",
+      "seed": 11
+    },
+    {
+      "voix": "En août, le patron de Take-Two : aucune remise pour les fêtes.",
+      "voix_jeu": "[short pause] En août, le patron de Tèke-Tou : aucune remise pour les fêtes.",
+      "visuels": [
+        "pixabay:office night empty",
+        "pixabay:newspaper printing"
+      ],
+      "lieu": "TAKE-TWO · AOÛT",
+      "seed": 24
+    },
+    {
+      "voix": "GTA 5 a attendu plus de 2 ans pour sa 1re remise.",
+      "voix_jeu": "[short pause] GTA 5 a attendu plus de 2 ans pour sa 1re remise.",
+      "visuels": [
+        "officiel:#XL-207",
+        "officiel:#XL-140"
+      ],
+      "compteur": {
+        "valeur": 2,
+        "prefixe": "+ DE ",
+        "suffixe": " ANS",
+        "label": "AVANT LA 1RE REMISE DE GTA 5"
+      },
+      "seed": 37
+    },
+    {
+      "voix": "Sauf que cette semaine, GTA 6 sur PS5 passe à 69,99 dollars chez un revendeur : 10 de moins.",
+      "voix_jeu": "[surprised] Sauf que cette semaine, GTA 6 sur PS5 passe à 69,99 dollars chez un revendeur : 10 de moins.",
+      "visuels": [
+        "pixabay:game controller dark",
+        "officiel:store robbery"
+      ],
+      "coupure": {
+        "source": "COMICBOOK",
+        "date": "15 DÉC. 2026",
+        "titre": "10 $ de moins sur GTA 6, mais seulement sur PS5"
+      },
+      "seed": 50
+    },
+    {
+      "voix": "Verdict : à moitié vrai. Rockstar ne baisse rien, le magasin si.",
+      "voix_jeu": "[dramatically] Verdict : à moitié vrai. Rockstar ne baisse rien, le magasin si.",
+      "visuels": [
+        "officiel:#T2-053",
+        "pixabay:money counting",
+        "officiel:#XL-159"
+      ],
+      "tampon": "À MOITIÉ VRAI",
+      "tamponMot": "moitié",
+      "seed": 63
+    },
+    {
+      "voix": "Mais code PS5, édition Standard, jusqu'au 4 janvier.",
+      "visuels": [
+        "pixabay:game controller dark",
+        "officiel:woman holding gun"
+      ],
+      "document": {
+        "entete": "L'OFFRE",
+        "titre": "LES LIMITES",
+        "lignes": [
+          "Console : [[PS5 seulement]]",
+          "Édition : [[Standard]]",
+          "Fin : [[4 janvier]]"
+        ]
+      },
+      "seed": 76
+    },
+    {
+      "voix": "Pas de promo pour la Xbox, ni pour l'Ultimate.",
+      "visuels": [
+        "officiel:nightclub party",
+        "pixabay:stock market screen"
+      ],
+      "seed": 89
+    },
+    {
+      "voix": "Take-Two fixe le prix, les magasins font le reste. Et on te dit que…",
+      "visuels": [
+        "officiel:helicopter",
+        "officiel:man driving fast car"
+      ],
+      "seed": 102
+    }
+  ],
+  "format": "mythe",
+  "theme": "presse",
+  "apprend": [
+    "Rockstar et Take-Two n'ont prévu aucune remise pour les fêtes (Zelnick, août 2026), mais les magasins fixent leurs prix : une baisse vient de leur marge, pas de celle de Rockstar.",
+    "Depuis la mi-décembre, le revendeur Woot vend GTA 6 sur PS5 à 69,99 $ au lieu de 80 $, soit 13 % de moins, jusqu'au 4 janvier ou fin du stock.",
+    "L'offre ne concerne que le code numérique PS5 en édition Standard : ni l'Ultimate, ni la Xbox. GTA 5 a attendu plus de 2 ans pour sa première remise numérique officielle."
+  ]
+}

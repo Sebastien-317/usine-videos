@@ -1,0 +1,27 @@
+La vidéo du jour est en file d'attente pour le 19/12 à 19:00 (`20261219-1900-gta6-fr`).
+
+- **Sujet :** « GTA 6 en promo à Noël ? Le verdict ». Format `mythe` (la veille c'était un `guide`), thème `presse`. Verdict : « à moitié vrai ».
+- **Ce que le joueur apprend :**
+  - Rockstar et Take-Two n'ont prévu aucune remise pour les fêtes, mais les magasins fixent leurs prix.
+  - Le revendeur Woot vend GTA 6 sur PS5 à 69,99 $ au lieu de 80 $, soit 13 % de moins.
+  - L'offre ne vaut que pour le code PS5 en édition Standard, jusqu'au 4 janvier ou fin du stock. Elle ne couvre ni la Xbox ni l'Ultimate.
+- **Sources :** Beebom (11 août), GTA Boom, Notebookcheck (12 déc.) et ComicBook (15 déc.).
+- **Voix :** le contrôle a entendu « Tech2 » à la place de « Take-Two », mais je n'ai plus de correction de voix possible. Le mot est peut-être mal prononcé dans la vidéo.
+- **À savoir :** l'offre Woot est en dollars et ni les articles ni moi n'avons précisé son pays, donc elle ne sert peut-être pas à un joueur francophone. Les déclarations de Zelnick datent d'août, d'avant la sortie. Les plans officiels sont bien là.
+[in#0 @ 0x55c903014d00] Error opening input: No such file or directory
+Error opening input file /home/runner/work/usine-videos/usine-videos/file_attente/20261218-1900-gta6-fr/video.mp4.
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "/home/runner/work/usine-videos/usine-videos/veto.py", line 141, in <module>
+    {"envoyer": envoyer, "lire": lire}.get(sys.argv[1], lambda: message(sys.argv[2]))()
+  File "/home/runner/work/usine-videos/usine-videos/veto.py", line 77, in envoyer
+    return envoyer_manuel()
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/usine-videos/usine-videos/veto.py", line 61, in envoyer_manuel
+    fichier = version_publication(d)
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/usine-videos/usine-videos/veto.py", line 46, in version_publication
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "video.mp4"), "-c:v", "libx264", "-preset", "veryfast",
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/home/runner/work/usine-videos/usine-videos/file_attente/20261218-1900-gta6-fr/video.mp4', '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '9M', '-maxrate', '9M', '-bufsize', '18M', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '/home/runner/work/usine-videos/usine-videos/file_attente/20261218-1900-gta6-fr/publication.mp4']' returned non-zero exit status 254.
